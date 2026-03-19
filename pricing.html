@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jawsnapper Web Co. | Pricing</title>
+  <link rel="icon" href="jawsnapper-logo-actual.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Antonio:wght@400;500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ink: #0d1820;
+      --steel: #193747;
+      --ocean: #0d5c78;
+      --foam: #eef4f7;
+      --sand: #f7f1e8;
+      --gold: #e3b15a;
+      --white: #ffffff;
+      --line: rgba(13, 24, 32, 0.12);
+      --shadow: 0 20px 45px rgba(13, 24, 32, 0.12);
+      --max: 1180px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Inter", sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at top left, rgba(227, 177, 90, 0.18), transparent 32%),
+        linear-gradient(180deg, #f8f2e8 0%, #f4f7f8 36%, #ffffff 100%);
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      backdrop-filter: blur(12px);
+      background: rgba(255, 255, 255, 0.86);
+      border-bottom: 1px solid rgba(13, 24, 32, 0.08);
+    }
+
+    .nav {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 18px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      text-decoration: none;
+    }
+
+    .brand img {
+      width: 48px;
+      height: 48px;
+      object-fit: contain;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1;
+    }
+
+    .brand-top,
+    .brand-bottom,
+    h1,
+    h2,
+    h3,
+    .price {
+      font-family: "Antonio", sans-serif;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .brand-top {
+      font-size: 1.25rem;
+      font-weight: 700;
+    }
+
+    .brand-bottom {
+      margin-top: 4px;
+      font-size: 0.9rem;
+      color: var(--ocean);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      font-size: 0.95rem;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: rgba(13, 24, 32, 0.76);
+    }
+
+    .nav-links a:hover,
+    .nav-links a:focus-visible,
+    .nav-links .active {
+      color: var(--ink);
+    }
+
+    .nav-cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      height: 44px;
+      padding: 0 18px;
+      border-radius: 999px;
+      background: var(--ink);
+      color: var(--white);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .hero,
+    .section,
+    .footer {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding-left: 24px;
+      padding-right: 24px;
+    }
+
+    .hero {
+      padding-top: 56px;
+      padding-bottom: 34px;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 320px;
+      gap: 34px;
+      align-items: end;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--ocean);
+      margin-bottom: 18px;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 44px;
+      height: 1px;
+      background: currentColor;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(3rem, 8vw, 6rem);
+      line-height: 0.95;
+      max-width: 10ch;
+    }
+
+    .hero p,
+    .section-copy,
+    .card p,
+    .faq p,
+    .terms li,
+    .model-card p {
+      line-height: 1.75;
+      color: rgba(13, 24, 32, 0.8);
+    }
+
+    .hero p {
+      margin: 20px 0 0;
+      max-width: 56ch;
+      font-size: 1.05rem;
+    }
+
+    .hero-aside {
+      padding: 24px;
+      border-radius: 24px;
+      background: rgba(255, 255, 255, 0.78);
+      border: 1px solid rgba(13, 24, 32, 0.08);
+      box-shadow: var(--shadow);
+    }
+
+    .hero-aside strong {
+      display: block;
+      margin-bottom: 8px;
+      font-size: 1rem;
+    }
+
+    .section {
+      padding-top: 54px;
+      padding-bottom: 22px;
+    }
+
+    .section-head {
+      display: grid;
+      grid-template-columns: minmax(0, 0.72fr) minmax(0, 1fr);
+      gap: 36px;
+      margin-bottom: 28px;
+    }
+
+    h2 {
+      margin: 0;
+      font-size: clamp(2.2rem, 5vw, 4rem);
+      line-height: 0.98;
+    }
+
+    .pricing-grid,
+    .model-grid,
+    .faq-grid {
+      display: grid;
+      gap: 22px;
+    }
+
+    .pricing-grid {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .card,
+    .model-card,
+    .faq,
+    .cta-panel {
+      border-radius: 24px;
+      background: rgba(255, 255, 255, 0.82);
+      border: 1px solid rgba(13, 24, 32, 0.08);
+      box-shadow: var(--shadow);
+    }
+
+    .card {
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .card.featured {
+      background: linear-gradient(180deg, rgba(13, 92, 120, 0.08), rgba(255, 255, 255, 0.96));
+      border-color: rgba(13, 92, 120, 0.18);
+    }
+
+    .kicker {
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--ocean);
+    }
+
+    .price {
+      font-size: 3rem;
+      line-height: 1;
+    }
+
+    .price small {
+      font-size: 0.95rem;
+      font-family: "Inter", sans-serif;
+      text-transform: none;
+      letter-spacing: 0;
+      color: rgba(13, 24, 32, 0.6);
+    }
+
+    .card ul,
+    .terms ul {
+      margin: 0;
+      padding-left: 18px;
+      color: rgba(13, 24, 32, 0.8);
+      line-height: 1.8;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      padding: 0 20px;
+      border-radius: 999px;
+      background: var(--ink);
+      color: var(--white);
+      text-decoration: none;
+      font-weight: 700;
+      width: fit-content;
+    }
+
+    .button.secondary {
+      background: transparent;
+      color: var(--ink);
+      border: 1px solid rgba(13, 24, 32, 0.12);
+    }
+
+    .model-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .model-card,
+    .faq {
+      padding: 28px;
+    }
+
+    .model-card h3,
+    .faq h3 {
+      margin: 0 0 12px;
+      font-size: 1.55rem;
+      line-height: 1;
+    }
+
+    .faq-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .terms {
+      padding: 30px;
+      border-radius: 24px;
+      background: rgba(247, 241, 232, 0.75);
+      border: 1px solid rgba(13, 24, 32, 0.08);
+    }
+
+    .cta-panel {
+      padding: 34px;
+      background: linear-gradient(135deg, #0d1820 0%, #11415a 100%);
+      color: var(--white);
+    }
+
+    .cta-panel p {
+      color: rgba(255, 255, 255, 0.82);
+      max-width: 44ch;
+    }
+
+    .footer {
+      padding-top: 40px;
+      padding-bottom: 42px;
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      font-size: 0.95rem;
+      color: rgba(13, 24, 32, 0.62);
+    }
+
+    @media (max-width: 1024px) {
+      .hero,
+      .section-head,
+      .pricing-grid,
+      .model-grid,
+      .faq-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 760px) {
+      .nav {
+        flex-wrap: wrap;
+      }
+
+      .nav-links {
+        width: 100%;
+        order: 3;
+        justify-content: space-between;
+        gap: 14px;
+        overflow-x: auto;
+        padding-bottom: 4px;
+      }
+
+      .footer {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <a class="brand" href="index.html">
+        <img src="jawsnapper-logo-actual.png" alt="Jawsnapper logo">
+        <span class="brand-text">
+          <span class="brand-top">Jawsnapper</span>
+          <span class="brand-bottom">Web Co.</span>
+        </span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html#services">Services</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#process">Process</a>
+        <a class="active" href="pricing.html">Pricing</a>
+        <a href="index.html#contact">Contact</a>
+      </div>
+      <a class="nav-cta" href="mailto:info@jawsnapper.com">Start a Project</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <span class="eyebrow">Business model and pricing</span>
+        <h1>Simple offers. Clear numbers. Room to customize.</h1>
+        <p>
+          This page is intentionally straightforward. Most small business clients do not need a mysterious custom quote for everything. They need a starting point, a clear service model, and enough flexibility to add what matters.
+        </p>
+      </div>
+      <aside class="hero-aside">
+        <strong>Recommended position</strong>
+        <p>
+          Lead with fixed-fee starter packages, add scoped upgrades, and keep monthly support separate. That is easier to sell than hourly-only pricing and gives you a cleaner path from small project to recurring work.
+        </p>
+      </aside>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <h2>Core packages</h2>
+        <div class="section-copy">
+          Use these as your public-facing prices. They are concrete enough to be useful but broad enough that you can still scope real projects without boxing yourself in.
+        </div>
+      </div>
+      <div class="pricing-grid">
+        <article class="card">
+          <div class="kicker">Starter</div>
+          <h3>Launch Site</h3>
+          <div class="price">$1,500 <small>starting</small></div>
+          <p>Best for a solo operator or small local business that needs a clean, credible online presence fast.</p>
+          <ul>
+            <li>One-page or small brochure site</li>
+            <li>Mobile-responsive build</li>
+            <li>Basic contact form</li>
+            <li>Light copy shaping</li>
+            <li>Launch support</li>
+          </ul>
+          <a class="button secondary" href="mailto:info@jawsnapper.com?subject=Launch%20Site">Ask about Launch Site</a>
+        </article>
+
+        <article class="card featured">
+          <div class="kicker">Most useful</div>
+          <h3>Business Site</h3>
+          <div class="price">$3,000 <small>starting</small></div>
+          <p>Best default offer. Enough room for positioning, stronger design, and a site that does more than just exist.</p>
+          <ul>
+            <li>Up to five core pages</li>
+            <li>Custom layout and visual treatment</li>
+            <li>Content structure and CTA guidance</li>
+            <li>Performance and mobile optimization</li>
+            <li>Basic on-page SEO setup</li>
+          </ul>
+          <a class="button" href="mailto:info@jawsnapper.com?subject=Business%20Site">Ask about Business Site</a>
+        </article>
+
+        <article class="card">
+          <div class="kicker">Higher touch</div>
+          <h3>Growth Site</h3>
+          <div class="price">$5,500 <small>starting</small></div>
+          <p>For businesses that need a more strategic site, more page types, or stronger conversion thinking from the start.</p>
+          <ul>
+            <li>Expanded page set</li>
+            <li>Stronger visual system</li>
+            <li>Section-by-section messaging support</li>
+            <li>Lead-gen focused structure</li>
+            <li>Post-launch refinement window</li>
+          </ul>
+          <a class="button secondary" href="mailto:info@jawsnapper.com?subject=Growth%20Site">Ask about Growth Site</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <h2>Business model</h2>
+        <div class="section-copy">
+          This is the boilerplate strategy I would use if you want Jawsnapper to feel commercially sane from day one instead of improvising every quote.
+        </div>
+      </div>
+      <div class="model-grid">
+        <article class="model-card">
+          <h3>1. Sell fixed-scope projects first</h3>
+          <p>
+            Small clients buy outcomes more easily than hours. Public package pricing lowers friction and gives you a clean way to qualify prospects.
+          </p>
+        </article>
+        <article class="model-card">
+          <h3>2. Use add-ons to expand revenue</h3>
+          <p>
+            Copy help, extra pages, booking integrations, blog setup, analytics, and SEO cleanup should sit outside the base package so the core offer stays simple.
+          </p>
+        </article>
+        <article class="model-card">
+          <h3>3. Keep support as monthly recurring work</h3>
+          <p>
+            Separate launch from maintenance. A support retainer is easier to renew when it is framed as ongoing care, edits, monitoring, and small improvements.
+          </p>
+        </article>
+        <article class="model-card">
+          <h3>4. Reserve hourly pricing for edge cases</h3>
+          <p>
+            Hourly work is still useful for audits, emergency fixes, or inherited messes, but it should not be the main public-facing offer unless you want every call to start with uncertainty.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <h2>Add-ons and retainers</h2>
+        <div class="section-copy">
+          These give you a clean upsell path without making the base packages too complicated.
+        </div>
+      </div>
+      <div class="pricing-grid">
+        <article class="card">
+          <div class="kicker">Add-on</div>
+          <h3>Extra Pages</h3>
+          <div class="price">$250 <small>per page</small></div>
+          <p>Use when the core structure is set and the client simply needs more page count.</p>
+        </article>
+        <article class="card">
+          <div class="kicker">Add-on</div>
+          <h3>Copy Cleanup</h3>
+          <div class="price">$400 <small>and up</small></div>
+          <p>For clients with decent raw material that needs tightening, restructuring, or CTA help.</p>
+        </article>
+        <article class="card">
+          <div class="kicker">Recurring</div>
+          <h3>Site Care</h3>
+          <div class="price">$150 <small>per month</small></div>
+          <p>Hosting coordination, small edits, plugin updates, uptime checks, and a reasonable support buffer.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <h2>FAQ and positioning</h2>
+        <div class="section-copy">
+          These are the questions clients actually ask when they want to know if your pricing is real or just a placeholder.
+        </div>
+      </div>
+      <div class="faq-grid">
+        <article class="faq">
+          <h3>Why not list one flat price?</h3>
+          <p>Because a one-page service site and a multi-page lead-generation build are not the same project. Public starting prices are honest without pretending every client needs the same thing.</p>
+        </article>
+        <article class="faq">
+          <h3>Do you need an hourly rate?</h3>
+          <p>Yes, but use it as a back-pocket tool. A reasonable starting point would be $100 to $150 per hour for audit work, technical cleanup, or requests that fall outside normal package scope.</p>
+        </article>
+        <article class="faq">
+          <h3>What should the payment structure be?</h3>
+          <p>A clean default is 50% deposit, 25% at midpoint, 25% before launch. For smaller projects, 50/50 is fine. Do not launch before final payment is settled.</p>
+        </article>
+        <article class="faq">
+          <h3>What should you avoid?</h3>
+          <p>Underpricing full custom work, bundling unlimited edits into the base fee, and letting every project become a vague “web presence” engagement with no scope boundaries.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="terms">
+        <h2>Baseline terms</h2>
+        <ul>
+          <li>All listed prices are starting points based on scope.</li>
+          <li>Custom requests, advanced integrations, and major content generation are quoted separately.</li>
+          <li>Timeline depends on client response speed and content readiness.</li>
+          <li>Hosting, domain, premium plugins, and third-party subscriptions are billed separately unless explicitly included.</li>
+          <li>One defined revision round per milestone keeps scope sane; additional rounds can be billed separately.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="cta-panel">
+        <h2>Use this as the public version.</h2>
+        <p>
+          If you want, I can tighten these prices to match your actual target client, local market, and whether you want to optimize for volume, higher-ticket projects, or recurring monthly work.
+        </p>
+        <a class="button" href="mailto:info@jawsnapper.com?subject=Jawsnapper%20Pricing%20Question">Refine the pricing model</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div>&copy; 2026 Jawsnapper Web Co.</div>
+    <div>Clear scopes. Better sites. Less guessing.</div>
+  </footer>
+</body>
+</html>

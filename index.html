@@ -1,153 +1,762 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Jawsnapper Web Co.</title>
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jawsnapper Web Co. | Sites that bite.</title>
+  <link rel="icon" href="jawsnapper-logo-actual.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Antonio:wght@400;500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
+    :root {
+      --ink: #0d1820;
+      --steel: #193747;
+      --ocean: #0d5c78;
+      --foam: #eef4f7;
+      --sand: #f7f1e8;
+      --gold: #e3b15a;
+      --white: #ffffff;
+      --line: rgba(13, 24, 32, 0.12);
+      --shadow: 0 20px 45px rgba(13, 24, 32, 0.12);
+      --max: 1180px;
+    }
+
     * {
       box-sizing: border-box;
     }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
     body {
       margin: 0;
-      font-family: 'Roboto', sans-serif;
-      background-color: #fdf8f2;
-      color: #111;
+      font-family: "Inter", sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at top left, rgba(227, 177, 90, 0.18), transparent 32%),
+        linear-gradient(180deg, #f8f2e8 0%, #f4f7f8 36%, #ffffff 100%);
     }
-    header {
-      background-color: #001F2E;
-      color: white;
-      padding: 2rem 1rem;
-      text-align: center;
+
+    img {
+      max-width: 100%;
+      display: block;
     }
-    header img {
-      max-width: 120px;
-      margin-bottom: 1rem;
+
+    a {
+      color: inherit;
     }
-    header h1 {
-      font-family: 'Bebas Neue', sans-serif;
-      font-size: 3rem;
-      margin: 0;
+
+    .site-shell {
+      overflow: clip;
     }
-    header p {
-      font-size: 1.25rem;
-      margin-top: 0.5rem;
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      backdrop-filter: blur(12px);
+      background: rgba(255, 255, 255, 0.86);
+      border-bottom: 1px solid rgba(13, 24, 32, 0.08);
     }
-    section {
-      padding: 4rem 1rem;
-      max-width: 900px;
+
+    .nav {
+      max-width: var(--max);
       margin: 0 auto;
+      padding: 18px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
     }
-    .services h2,
-    .about h2,
-    .owner h2,
-    .contact h2 {
-      font-family: 'Bebas Neue', sans-serif;
-      font-size: 2.5rem;
-      border-left: 6px solid #0086A8;
-      padding-left: 0.5rem;
-      margin-bottom: 1.5rem;
-    }
-    .services ul {
-      list-style: none;
-      padding: 0;
-    }
-    .services li {
-      font-size: 1.1rem;
-      margin-bottom: 1rem;
-    }
-    .about p,
-    .owner p,
-    .contact p {
-      font-size: 1.1rem;
-      line-height: 1.6;
-    }
-    .owner a {
-      color: #0086A8;
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
       text-decoration: none;
-      font-weight: bold;
+      min-width: 0;
     }
-    .owner a:hover {
-      text-decoration: underline;
+
+    .brand img {
+      width: 48px;
+      height: 48px;
+      object-fit: contain;
     }
-    .cta {
-      background-color: #0086A8;
-      color: white;
-      text-align: center;
-      padding: 3rem 1rem;
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1;
     }
-    .cta h2 {
-      font-family: 'Bebas Neue', sans-serif;
-      font-size: 2.5rem;
-      margin-bottom: 1rem;
+
+    .brand-top,
+    .brand-bottom {
+      font-family: "Antonio", sans-serif;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
     }
-    .cta a {
-      display: inline-block;
-      background: #fff;
-      color: #0086A8;
-      padding: 0.75rem 2rem;
-      text-decoration: none;
-      font-weight: bold;
-      border-radius: 4px;
-      transition: background 0.3s;
+
+    .brand-top {
+      font-size: 1.25rem;
+      font-weight: 700;
     }
-    .cta a:hover {
-      background: #f1f1f1;
-    }
-    footer {
-      background: #001F2E;
-      color: white;
-      text-align: center;
-      padding: 1rem;
+
+    .brand-bottom {
       font-size: 0.9rem;
+      color: var(--ocean);
+      margin-top: 4px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      font-size: 0.95rem;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: rgba(13, 24, 32, 0.76);
+    }
+
+    .nav-links a:hover,
+    .nav-links a:focus-visible {
+      color: var(--ink);
+    }
+
+    .nav-cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      height: 44px;
+      padding: 0 18px;
+      border-radius: 999px;
+      background: var(--ink);
+      color: var(--white);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .hero {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 48px 24px 40px;
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr) minmax(320px, 0.9fr);
+      gap: 44px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--ocean);
+      margin-bottom: 18px;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 44px;
+      height: 1px;
+      background: currentColor;
+    }
+
+    h1,
+    h2,
+    h3 {
+      margin: 0;
+      font-family: "Antonio", sans-serif;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      line-height: 0.98;
+    }
+
+    h1 {
+      font-size: clamp(3.3rem, 8vw, 7.1rem);
+      max-width: 11ch;
+    }
+
+    .hero-copy p,
+    .section-copy p,
+    .bio-copy p,
+    .contact-card p {
+      font-size: 1.05rem;
+      line-height: 1.75;
+      color: rgba(13, 24, 32, 0.8);
+    }
+
+    .hero-copy p {
+      max-width: 56ch;
+      margin: 22px 0 0;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 28px;
+    }
+
+    .button,
+    .button-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 50px;
+      padding: 0 22px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 700;
+    }
+
+    .button {
+      background: var(--ink);
+      color: var(--white);
+    }
+
+    .button-secondary {
+      border: 1px solid rgba(13, 24, 32, 0.12);
+      background: rgba(255, 255, 255, 0.7);
+      color: var(--ink);
+    }
+
+    .hero-note {
+      margin-top: 20px;
+      font-size: 0.92rem;
+      color: rgba(13, 24, 32, 0.64);
+    }
+
+    .hero-visual {
+      position: relative;
+      min-height: 560px;
+    }
+
+    .hero-card {
+      position: relative;
+      height: 100%;
+      border-radius: 28px;
+      overflow: hidden;
+      background: linear-gradient(180deg, rgba(13, 92, 120, 0.14), rgba(13, 24, 32, 0.38));
+      box-shadow: var(--shadow);
+    }
+
+    .hero-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .hero-badge {
+      position: absolute;
+      left: 24px;
+      right: 24px;
+      bottom: 24px;
+      padding: 20px 22px;
+      border-radius: 18px;
+      background: rgba(255, 255, 255, 0.92);
+      border: 1px solid rgba(13, 24, 32, 0.08);
+      box-shadow: 0 16px 35px rgba(13, 24, 32, 0.1);
+    }
+
+    .hero-badge strong {
+      display: block;
+      font-size: 1rem;
+      margin-bottom: 6px;
+    }
+
+    .hero-badge span {
+      font-size: 0.92rem;
+      color: rgba(13, 24, 32, 0.68);
+      line-height: 1.5;
+    }
+
+    .ticker {
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      overflow: hidden;
+      background: rgba(255, 255, 255, 0.45);
+    }
+
+    .ticker-track {
+      display: flex;
+      gap: 28px;
+      min-width: max-content;
+      padding: 18px 0;
+      animation: drift 22s linear infinite;
+    }
+
+    .ticker-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 14px;
+      font-family: "Antonio", sans-serif;
+      font-size: 2rem;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+
+    .ticker-item img {
+      width: 28px;
+      height: 28px;
+      object-fit: contain;
+    }
+
+    @keyframes drift {
+      from { transform: translateX(0); }
+      to { transform: translateX(-50%); }
+    }
+
+    .section {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 84px 24px;
+    }
+
+    .section-head {
+      display: grid;
+      grid-template-columns: minmax(0, 0.7fr) minmax(0, 1fr);
+      gap: 36px;
+      align-items: start;
+      margin-bottom: 34px;
+    }
+
+    .section-head h2 {
+      font-size: clamp(2.2rem, 5vw, 4.4rem);
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 22px;
+    }
+
+    .card {
+      padding: 28px;
+      border-radius: 22px;
+      background: rgba(255, 255, 255, 0.82);
+      border: 1px solid rgba(13, 24, 32, 0.08);
+      box-shadow: var(--shadow);
+    }
+
+    .card-index {
+      font-family: "Antonio", sans-serif;
+      font-size: 0.9rem;
+      letter-spacing: 0.16em;
+      color: var(--ocean);
+      margin-bottom: 18px;
+    }
+
+    .card h3 {
+      font-size: 1.5rem;
+      margin-bottom: 12px;
+    }
+
+    .card p {
+      margin: 0;
+      line-height: 1.7;
+      color: rgba(13, 24, 32, 0.78);
+    }
+
+    .bio-grid {
+      display: grid;
+      grid-template-columns: minmax(280px, 0.9fr) minmax(0, 1.1fr);
+      gap: 34px;
+      align-items: stretch;
+    }
+
+    .bio-photo,
+    .contact-card {
+      border-radius: 26px;
+      overflow: hidden;
+      background: rgba(255, 255, 255, 0.86);
+      border: 1px solid rgba(13, 24, 32, 0.08);
+      box-shadow: var(--shadow);
+    }
+
+    .bio-photo img {
+      width: 100%;
+      height: 100%;
+      min-height: 520px;
+      object-fit: cover;
+    }
+
+    .bio-copy,
+    .contact-card {
+      padding: 32px;
+    }
+
+    .bio-copy h2,
+    .contact-card h2 {
+      font-size: clamp(2rem, 4vw, 3.7rem);
+      margin-bottom: 18px;
+    }
+
+    .bio-copy p {
+      margin: 0 0 16px;
+    }
+
+    .quote {
+      margin-top: 22px;
+      padding-top: 20px;
+      border-top: 1px solid var(--line);
+      font-size: 1rem;
+      color: rgba(13, 24, 32, 0.72);
+    }
+
+    .process-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .process-step {
+      padding: 24px;
+      border-top: 2px solid var(--gold);
+      background: rgba(255, 255, 255, 0.7);
+      border-radius: 20px;
+    }
+
+    .process-step strong {
+      display: block;
+      font-family: "Antonio", sans-serif;
+      font-size: 1.4rem;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+
+    .process-step p {
+      margin: 0;
+      line-height: 1.7;
+      color: rgba(13, 24, 32, 0.76);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+      gap: 24px;
+    }
+
+    .contact-card a {
+      color: var(--ocean);
+      text-decoration: none;
+      font-weight: 700;
+    }
+
+    .contact-list {
+      display: grid;
+      gap: 14px;
+      margin-top: 22px;
+    }
+
+    .contact-item {
+      padding: 16px 0;
+      border-top: 1px solid var(--line);
+    }
+
+    .contact-label {
+      display: block;
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: rgba(13, 24, 32, 0.58);
+      margin-bottom: 6px;
+    }
+
+    .contact-value {
+      font-size: 1.08rem;
+      color: var(--ink);
+    }
+
+    .cta-panel {
+      padding: 34px;
+      border-radius: 28px;
+      background: linear-gradient(135deg, #0d1820 0%, #11415a 100%);
+      color: var(--white);
+      box-shadow: var(--shadow);
+    }
+
+    .cta-panel h2 {
+      font-size: clamp(2rem, 5vw, 4rem);
+      margin-bottom: 14px;
+    }
+
+    .cta-panel p {
+      margin: 0 0 22px;
+      line-height: 1.7;
+      color: rgba(255, 255, 255, 0.82);
+      max-width: 44ch;
+    }
+
+    .cta-panel .button {
+      background: var(--white);
+      color: var(--ink);
+    }
+
+    .site-footer {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 26px 24px 44px;
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      font-size: 0.95rem;
+      color: rgba(13, 24, 32, 0.62);
+    }
+
+    @media (max-width: 1024px) {
+      .hero,
+      .section-head,
+      .bio-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .cards,
+      .process-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .hero-visual {
+        min-height: 480px;
+      }
+    }
+
+    @media (max-width: 760px) {
+      .nav {
+        flex-wrap: wrap;
+      }
+
+      .nav-links {
+        width: 100%;
+        order: 3;
+        justify-content: space-between;
+        gap: 14px;
+        overflow-x: auto;
+        padding-bottom: 4px;
+      }
+
+      .hero {
+        padding-top: 28px;
+      }
+
+      h1 {
+        max-width: none;
+      }
+
+      .cards,
+      .process-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-visual {
+        min-height: 400px;
+      }
+
+      .bio-photo img {
+        min-height: 360px;
+      }
+
+      .ticker-item {
+        font-size: 1.5rem;
+      }
+
+      .site-footer {
+        flex-direction: column;
+      }
     }
   </style>
 </head>
 <body>
-  <header>
-    <img src="ChatGPT Image Jul 13, 2025, 11_17_01 PM.png" alt="Jawsnapper Logo" />
-    <h1>JAWSNAPPER WEB CO.</h1>
-    <p>Sites that bite. Code that kills.</p>
-  </header>
+  <div class="site-shell">
+    <header class="site-header">
+      <nav class="nav">
+        <a class="brand" href="#top">
+          <img src="jawsnapper-logo-actual.png" alt="Jawsnapper logo">
+          <span class="brand-text">
+            <span class="brand-top">Jawsnapper</span>
+            <span class="brand-bottom">Web Co.</span>
+          </span>
+        </a>
+        <div class="nav-links">
+          <a href="#services">Services</a>
+          <a href="#about">About</a>
+          <a href="#process">Process</a>
+          <a href="pricing.html">Pricing</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <a class="nav-cta" href="mailto:info@jawsnapper.com">Start a Project</a>
+      </nav>
+    </header>
 
-  <section class="services">
-    <h2>What We Do</h2>
-    <ul>
-      <li>⚡ Custom Website Design & Development</li>
-      <li>🦈 Lightning-fast Performance Optimization</li>
-      <li>🌐 SEO-Ready & Mobile-First Responsive Design</li>
-      <li>🔒 Secure, Scalable Hosting Solutions</li>
-      <li>🛠 Ongoing Maintenance and Support</li>
-    </ul>
-  </section>
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <span class="eyebrow">Florida web design with teeth</span>
+          <h1>Sites that bite. Code that lands.</h1>
+          <p>
+            Jawsnapper builds sharp, personality-driven websites for small businesses that need more than a stale template. Clean design, faster pages, stronger messaging, and a site that looks like somebody actually cared.
+          </p>
+          <div class="hero-actions">
+            <a class="button" href="mailto:info@jawsnapper.com">Book an intro call</a>
+            <a class="button-secondary" href="#services">See what I do</a>
+          </div>
+          <p class="hero-note">
+            Built for owners who want a site that feels current, fast, and distinct without turning the process into a six-month ordeal.
+          </p>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-card">
+            <img src="ChatGPT Image Jul 13, 2025, 11_17_01 PM.png" alt="Jawsnapper brand artwork">
+            <div class="hero-badge">
+              <strong>Brand-first web work</strong>
+              <span>Positioning, page structure, visual polish, and implementation in one pass instead of splitting the work across five vendors.</span>
+            </div>
+          </div>
+        </div>
+      </section>
 
-  <section class="about">
-    <h2>Who We Are</h2>
-    <p>At Jawsnapper Web Co., we don’t just build websites — we sink our teeth into them. Proudly Florida-grown with a splash of Lakeland charm, we’re a small but mighty crew that knows how to wrangle wild ideas into sleek, high-performing websites.</p>
-    <p>Whether you’re just dipping your toes in the business waters or ready to give your online presence a serious bite, we’re here to help you snap into shape. We chew through clunky design, wrestle outdated layouts like gators in a swamp, and chomp down on bad user experience like it’s feeding time.</p>
-    <p>From local shops to growing brands, we help businesses across the Sunshine State make waves online — with bold design, sharp strategy, and web builds that really bite.</p>
-    <p>Let’s make your website something worth circling back to.</p>
-  </section>
+      <section class="ticker" aria-label="Jawsnapper brand highlights">
+        <div class="ticker-track">
+          <span class="ticker-item"><img src="jawsnapper-logo-actual.png" alt="">Fast</span>
+          <span class="ticker-item"><img src="jawsnapper-logo-actual.png" alt="">Bold</span>
+          <span class="ticker-item"><img src="jawsnapper-logo-actual.png" alt="">Clear</span>
+          <span class="ticker-item"><img src="jawsnapper-logo-actual.png" alt="">Custom</span>
+          <span class="ticker-item"><img src="jawsnapper-logo-actual.png" alt="">Practical</span>
+          <span class="ticker-item"><img src="jawsnapper-logo-actual.png" alt="">Fast</span>
+          <span class="ticker-item"><img src="jawsnapper-logo-actual.png" alt="">Bold</span>
+          <span class="ticker-item"><img src="jawsnapper-logo-actual.png" alt="">Clear</span>
+          <span class="ticker-item"><img src="jawsnapper-logo-actual.png" alt="">Custom</span>
+          <span class="ticker-item"><img src="jawsnapper-logo-actual.png" alt="">Practical</span>
+        </div>
+      </section>
 
-  <section class="owner">
-    <h2>Meet the Guy Behind the Bite</h2>
-    <p>Jawsnapper was founded by <a href="https://willhouston.net" target="_blank" rel="noopener noreferrer">Will Houston</a>, a Florida-loving developer, designer, and digital wrangler with a taste for bold ideas and clean code. With a passion for helping small businesses thrive, Will brings the brains behind the build — combining sharp design instincts with no-nonsense strategy to help your brand swim circles around the competition.</p>
-    <p>Whether you're launching your first site or ready to leave clunky templates behind, Will’s got the experience (and the bite) to make it happen.</p>
-  </section>
+      <section class="section" id="services">
+        <div class="section-head">
+          <h2>What Jawsnapper actually does</h2>
+          <div class="section-copy">
+            <p>
+              This is not a volume template mill. The offer is simple: build a site that looks professional, feels current, and helps a real business explain itself better online.
+            </p>
+          </div>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <div class="card-index">01</div>
+            <h3>Custom Site Design</h3>
+            <p>Landing pages and business sites designed around your message, your customers, and the kind of trust your business needs to build quickly.</p>
+          </article>
+          <article class="card">
+            <div class="card-index">02</div>
+            <h3>Performance Cleanup</h3>
+            <p>Faster load times, cleaner layouts, less template junk, and a site that feels responsive instead of bloated and half-finished.</p>
+          </article>
+          <article class="card">
+            <div class="card-index">03</div>
+            <h3>Practical Content Help</h3>
+            <p>Not just visuals. Page structure, section hierarchy, CTA placement, and copy direction so the site says something useful once it goes live.</p>
+          </article>
+        </div>
+      </section>
 
-  <section class="cta">
-    <h2>Ready to Make Waves?</h2>
-    <a href="#contact">Contact Us</a>
-  </section>
+      <section class="section" id="about">
+        <div class="bio-grid">
+          <div class="bio-photo">
+            <img src="ChatGPT Image Jul 13, 2025, 11_17_01 PM.png" alt="Jawsnapper brand visual">
+          </div>
+          <div class="bio-copy">
+            <span class="eyebrow">About the shop</span>
+            <h2>Small by design. Better because of it.</h2>
+            <p>
+              Jawsnapper Web Co. is built for businesses that need something sharper than a drag-and-drop page but do not want the overhead and theater of a big agency engagement.
+            </p>
+            <p>
+              The work leans on strong structure, direct messaging, and lean implementation. That means fewer layers, fewer handoffs, and less time spent translating what you want to three different people.
+            </p>
+            <p>
+              The goal is simple: make your site look like your business has its act together.
+            </p>
+            <div class="quote">
+              Founder: <a href="https://willhouston.net" target="_blank" rel="noopener noreferrer">Will Houston</a><br>
+              Developer, designer, and the person actually doing the work.
+            </div>
+          </div>
+        </div>
+      </section>
 
-  <section class="contact" id="contact">
-    <h2>Contact</h2>
-    <p>Email us at <a href="mailto:info@jawsnapper.com">info@jawsnapper.com</a></p>
-  </section>
+      <section class="section" id="process">
+        <div class="section-head">
+          <h2>How the work runs</h2>
+          <div class="section-copy">
+            <p>
+              The process stays simple on purpose. No overproduced discovery circus, no vague “creative exploration” loop, no guessing what happens next.
+            </p>
+          </div>
+        </div>
+        <div class="process-grid">
+          <div class="process-step">
+            <strong>Scope</strong>
+            <p>We define what the site needs to do, what pages matter, and what the real business goal is.</p>
+          </div>
+          <div class="process-step">
+            <strong>Structure</strong>
+            <p>I shape the layout, hierarchy, and message so the site reads clearly before styling does the heavy lifting.</p>
+          </div>
+          <div class="process-step">
+            <strong>Build</strong>
+            <p>The site gets designed and implemented with attention to speed, responsiveness, and visual consistency.</p>
+          </div>
+          <div class="process-step">
+            <strong>Launch</strong>
+            <p>You get a cleaner site, a simpler handoff, and something that does not feel fragile the minute it goes live.</p>
+          </div>
+        </div>
+      </section>
 
-  <footer>
-    &copy; 2025 Jawsnapper Web Co. Built with blood, sweat, and pixels in Florida.
-  </footer>
+      <section class="section" id="contact">
+        <div class="contact-grid">
+          <div class="contact-card">
+            <span class="eyebrow">Get in touch</span>
+            <h2>Need a site with more bite?</h2>
+            <p>
+              If your current site feels dated, generic, slow, or just not very convincing, that is the right starting point. Jawsnapper is built for businesses that need a stronger web presence without overcomplicating the project.
+            </p>
+            <div class="contact-list">
+              <div class="contact-item">
+                <span class="contact-label">Email</span>
+                <div class="contact-value"><a href="mailto:info@jawsnapper.com">info@jawsnapper.com</a></div>
+              </div>
+              <div class="contact-item">
+                <span class="contact-label">Website</span>
+                <div class="contact-value"><a href="https://jawsnapper.com" target="_blank" rel="noopener noreferrer">jawsnapper.com</a></div>
+              </div>
+              <div class="contact-item">
+                <span class="contact-label">Founder</span>
+                <div class="contact-value"><a href="https://willhouston.net" target="_blank" rel="noopener noreferrer">Will Houston</a></div>
+              </div>
+            </div>
+          </div>
+          <div class="cta-panel">
+            <h2>Let’s make your site feel deliberate.</h2>
+            <p>
+              Stronger homepage. Clearer offer. Better mobile experience. Faster pages. Less template residue. That is the lane.
+            </p>
+            <a class="button" href="mailto:info@jawsnapper.com">Email Jawsnapper</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>&copy; 2026 Jawsnapper Web Co.</div>
+      <div>Built in Florida with cleaner code and fewer excuses.</div>
+    </footer>
+  </div>
 </body>
 </html>
