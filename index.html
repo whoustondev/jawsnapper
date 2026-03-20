@@ -286,10 +286,17 @@
 
     .ticker-track {
       display: flex;
-      gap: 28px;
       min-width: max-content;
       padding: 18px 0;
-      animation: drift 22s linear infinite;
+      animation: drift 26s linear infinite;
+    }
+
+    .ticker-group {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      flex-shrink: 0;
+      padding-right: 28px;
     }
 
     .ticker-item {
@@ -310,7 +317,7 @@
 
     @keyframes drift {
       from { transform: translateX(0); }
-      to { transform: translateX(-50%); }
+      to { transform: translateX(-33.3333%); }
     }
 
     .section {
@@ -385,6 +392,27 @@
       height: 100%;
       min-height: 520px;
       object-fit: cover;
+    }
+
+    .bio-photo.logo-panel {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: min(100%, 540px);
+      aspect-ratio: 1 / 1;
+      justify-self: center;
+      align-self: center;
+      padding: 6px;
+      background: #fffae0;
+    }
+
+    .bio-photo.logo-panel img {
+      width: 101.5%;
+      max-width: none;
+      min-height: 0;
+      height: auto;
+      object-fit: contain;
+      filter: saturate(0.94) hue-rotate(2deg) brightness(1.01);
     }
 
     .bio-copy,
@@ -578,7 +606,7 @@
     <header class="site-header">
       <nav class="nav">
         <a class="brand" href="#top">
-          <img src="jawsnapper-logo-actual.png" alt="Jawsnapper logo">
+          <img src="ChatGPT Image Aug 21, 2025, 01_11_13 PM.png" alt="Jawsnapper wave icon">
           <span class="brand-text">
             <span class="brand-top">Jawsnapper</span>
             <span class="brand-bottom">Web Co.</span>
@@ -591,7 +619,7 @@
           <a href="pricing.html">Pricing</a>
           <a href="#contact">Contact</a>
         </div>
-        <a class="nav-cta" href="mailto:info@jawsnapper.com">Start a Project</a>
+        <a class="nav-cta" href="contact.html">Start a Project</a>
       </nav>
     </header>
 
@@ -604,7 +632,7 @@
             Jawsnapper builds sharp, personality-driven websites for small businesses that need more than a stale template. Clean design, faster pages, stronger messaging, and a site that looks like somebody actually cared.
           </p>
           <div class="hero-actions">
-            <a class="button" href="mailto:info@jawsnapper.com">Book an intro call</a>
+            <a class="button" href="contact.html">Book an intro call</a>
             <a class="button-secondary" href="#services">See what I do</a>
           </div>
           <p class="hero-note">
@@ -613,7 +641,7 @@
         </div>
         <div class="hero-visual">
           <div class="hero-card">
-            <img src="ChatGPT Image Jul 13, 2025, 11_17_01 PM.png" alt="Jawsnapper brand artwork">
+            <img src="jawsnapper-logo-actual.png" alt="Jawsnapper logo">
             <div class="hero-badge">
               <strong>Brand-first web work</strong>
               <span>Positioning, page structure, visual polish, and implementation in one pass instead of splitting the work across five vendors.</span>
@@ -624,16 +652,27 @@
 
       <section class="ticker" aria-label="Jawsnapper brand highlights">
         <div class="ticker-track">
-          <span class="ticker-item"><img src="jawsnapper-logo-actual.png" alt="">Fast</span>
-          <span class="ticker-item"><img src="jawsnapper-logo-actual.png" alt="">Bold</span>
-          <span class="ticker-item"><img src="jawsnapper-logo-actual.png" alt="">Clear</span>
-          <span class="ticker-item"><img src="jawsnapper-logo-actual.png" alt="">Custom</span>
-          <span class="ticker-item"><img src="jawsnapper-logo-actual.png" alt="">Practical</span>
-          <span class="ticker-item"><img src="jawsnapper-logo-actual.png" alt="">Fast</span>
-          <span class="ticker-item"><img src="jawsnapper-logo-actual.png" alt="">Bold</span>
-          <span class="ticker-item"><img src="jawsnapper-logo-actual.png" alt="">Clear</span>
-          <span class="ticker-item"><img src="jawsnapper-logo-actual.png" alt="">Custom</span>
-          <span class="ticker-item"><img src="jawsnapper-logo-actual.png" alt="">Practical</span>
+          <div class="ticker-group" aria-hidden="true">
+            <span class="ticker-item"><img src="ChatGPT Image Aug 21, 2025, 01_11_13 PM.png" alt="">Fast</span>
+            <span class="ticker-item"><img src="ChatGPT Image Aug 21, 2025, 01_11_13 PM.png" alt="">Bold</span>
+            <span class="ticker-item"><img src="ChatGPT Image Aug 21, 2025, 01_11_13 PM.png" alt="">Clear</span>
+            <span class="ticker-item"><img src="ChatGPT Image Aug 21, 2025, 01_11_13 PM.png" alt="">Custom</span>
+            <span class="ticker-item"><img src="ChatGPT Image Aug 21, 2025, 01_11_13 PM.png" alt="">Practical</span>
+          </div>
+          <div class="ticker-group" aria-hidden="true">
+            <span class="ticker-item"><img src="ChatGPT Image Aug 21, 2025, 01_11_13 PM.png" alt="">Fast</span>
+            <span class="ticker-item"><img src="ChatGPT Image Aug 21, 2025, 01_11_13 PM.png" alt="">Bold</span>
+            <span class="ticker-item"><img src="ChatGPT Image Aug 21, 2025, 01_11_13 PM.png" alt="">Clear</span>
+            <span class="ticker-item"><img src="ChatGPT Image Aug 21, 2025, 01_11_13 PM.png" alt="">Custom</span>
+            <span class="ticker-item"><img src="ChatGPT Image Aug 21, 2025, 01_11_13 PM.png" alt="">Practical</span>
+          </div>
+          <div class="ticker-group" aria-hidden="true">
+            <span class="ticker-item"><img src="ChatGPT Image Aug 21, 2025, 01_11_13 PM.png" alt="">Fast</span>
+            <span class="ticker-item"><img src="ChatGPT Image Aug 21, 2025, 01_11_13 PM.png" alt="">Bold</span>
+            <span class="ticker-item"><img src="ChatGPT Image Aug 21, 2025, 01_11_13 PM.png" alt="">Clear</span>
+            <span class="ticker-item"><img src="ChatGPT Image Aug 21, 2025, 01_11_13 PM.png" alt="">Custom</span>
+            <span class="ticker-item"><img src="ChatGPT Image Aug 21, 2025, 01_11_13 PM.png" alt="">Practical</span>
+          </div>
         </div>
       </section>
 
@@ -667,8 +706,8 @@
 
       <section class="section" id="about">
         <div class="bio-grid">
-          <div class="bio-photo">
-            <img src="ChatGPT Image Jul 13, 2025, 11_17_01 PM.png" alt="Jawsnapper brand visual">
+          <div class="bio-photo logo-panel">
+            <img src="jawsnapper-logo-actual.png" alt="Jawsnapper logo">
           </div>
           <div class="bio-copy">
             <span class="eyebrow">About the shop</span>
@@ -730,7 +769,7 @@
             <div class="contact-list">
               <div class="contact-item">
                 <span class="contact-label">Email</span>
-                <div class="contact-value"><a href="mailto:info@jawsnapper.com">info@jawsnapper.com</a></div>
+                <div class="contact-value"><a href="contact.html">info@jawsnapper.com</a></div>
               </div>
               <div class="contact-item">
                 <span class="contact-label">Website</span>
@@ -747,7 +786,7 @@
             <p>
               Stronger homepage. Clearer offer. Better mobile experience. Faster pages. Less template residue. That is the lane.
             </p>
-            <a class="button" href="mailto:info@jawsnapper.com">Email Jawsnapper</a>
+            <a class="button" href="contact.html">Email Jawsnapper</a>
           </div>
         </div>
       </section>

@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jawsnapper Web Co. | Contact</title>
+  <link rel="icon" href="jawsnapper-logo-actual.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Antonio:wght@400;500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ink: #0d1820;
+      --ocean: #0d5c78;
+      --sand: #f7f1e8;
+      --white: #ffffff;
+      --line: rgba(13, 24, 32, 0.12);
+      --shadow: 0 20px 45px rgba(13, 24, 32, 0.12);
+      --max: 1180px;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: "Inter", sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at top left, rgba(227, 177, 90, 0.18), transparent 32%),
+        linear-gradient(180deg, #f8f2e8 0%, #f4f7f8 36%, #ffffff 100%);
+    }
+
+    a { color: inherit; }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      backdrop-filter: blur(12px);
+      background: rgba(255, 255, 255, 0.86);
+      border-bottom: 1px solid rgba(13, 24, 32, 0.08);
+    }
+
+    .nav {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 18px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      text-decoration: none;
+    }
+
+    .brand img {
+      width: 48px;
+      height: 48px;
+      object-fit: contain;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1;
+    }
+
+    .brand-top,
+    .brand-bottom,
+    h1,
+    h2 {
+      font-family: "Antonio", sans-serif;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .brand-top {
+      font-size: 1.25rem;
+      font-weight: 700;
+    }
+
+    .brand-bottom {
+      margin-top: 4px;
+      font-size: 0.9rem;
+      color: var(--ocean);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      font-size: 0.95rem;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: rgba(13, 24, 32, 0.76);
+    }
+
+    .nav-links a:hover,
+    .nav-links a:focus-visible,
+    .nav-links .active {
+      color: var(--ink);
+    }
+
+    .nav-cta,
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      padding: 0 20px;
+      border-radius: 999px;
+      background: var(--ink);
+      color: var(--white);
+      text-decoration: none;
+      font-weight: 700;
+      border: 0;
+      cursor: pointer;
+    }
+
+    .hero,
+    .content,
+    .footer {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding-left: 24px;
+      padding-right: 24px;
+    }
+
+    .hero {
+      padding-top: 56px;
+      padding-bottom: 26px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--ocean);
+      margin-bottom: 18px;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 44px;
+      height: 1px;
+      background: currentColor;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(3rem, 8vw, 6rem);
+      line-height: 0.95;
+      max-width: 10ch;
+    }
+
+    .hero p,
+    .contact-card p,
+    .contact-card li {
+      line-height: 1.75;
+      color: rgba(13, 24, 32, 0.8);
+    }
+
+    .hero p {
+      max-width: 56ch;
+      font-size: 1.05rem;
+      margin: 20px 0 0;
+    }
+
+    .content {
+      padding-top: 22px;
+      padding-bottom: 48px;
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(300px, 0.85fr);
+      gap: 24px;
+    }
+
+    .contact-card {
+      padding: 30px;
+      border-radius: 24px;
+      background: rgba(255, 255, 255, 0.82);
+      border: 1px solid rgba(13, 24, 32, 0.08);
+      box-shadow: var(--shadow);
+    }
+
+    h2 {
+      margin: 0 0 14px;
+      font-size: clamp(1.8rem, 4vw, 3rem);
+      line-height: 1;
+    }
+
+    form {
+      display: grid;
+      gap: 18px;
+    }
+
+    .field-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    label {
+      display: grid;
+      gap: 8px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: rgba(13, 24, 32, 0.82);
+    }
+
+    input,
+    select,
+    textarea {
+      width: 100%;
+      padding: 14px 16px;
+      border-radius: 16px;
+      border: 1px solid rgba(13, 24, 32, 0.12);
+      background: rgba(255, 255, 255, 0.96);
+      font: inherit;
+      color: var(--ink);
+    }
+
+    textarea {
+      min-height: 180px;
+      resize: vertical;
+    }
+
+    .helper {
+      margin-top: 14px;
+      font-size: 0.92rem;
+      color: rgba(13, 24, 32, 0.62);
+    }
+
+    .contact-card ul {
+      margin: 18px 0 0;
+      padding-left: 18px;
+    }
+
+    .footer {
+      padding-top: 20px;
+      padding-bottom: 42px;
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      font-size: 0.95rem;
+      color: rgba(13, 24, 32, 0.62);
+    }
+
+    @media (max-width: 980px) {
+      .content,
+      .field-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 760px) {
+      .nav {
+        flex-wrap: wrap;
+      }
+
+      .nav-links {
+        width: 100%;
+        order: 3;
+        justify-content: space-between;
+        gap: 14px;
+        overflow-x: auto;
+        padding-bottom: 4px;
+      }
+
+      .footer {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <a class="brand" href="index.html">
+        <img src="ChatGPT Image Aug 21, 2025, 01_11_13 PM.png" alt="Jawsnapper wave icon">
+        <span class="brand-text">
+          <span class="brand-top">Jawsnapper</span>
+          <span class="brand-bottom">Web Co.</span>
+        </span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html#services">Services</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#process">Process</a>
+        <a href="pricing.html">Pricing</a>
+        <a class="active" href="contact.html">Contact</a>
+      </div>
+      <a class="nav-cta" href="contact.html">Start a Project</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <span class="eyebrow">Contact Jawsnapper</span>
+      <h1>Send the message here.</h1>
+      <p>
+        No email client required. Fill this out and it will submit directly from the site. If you want, you can still mention timing, budget, or what kind of site you are trying to build.
+      </p>
+    </section>
+
+    <section class="content">
+      <div class="contact-card">
+        <h2>Project Form</h2>
+        <form action="https://formsubmit.co/info@jawsnapper.com" method="POST">
+          <input type="hidden" name="_subject" value="New Jawsnapper inquiry">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_next" value="https://jawsnapper.com/contact.html?sent=1">
+
+          <div class="field-grid">
+            <label>
+              Name
+              <input type="text" name="name" required>
+            </label>
+            <label>
+              Email
+              <input type="email" name="email" required>
+            </label>
+          </div>
+
+          <div class="field-grid">
+            <label>
+              Business
+              <input type="text" name="business">
+            </label>
+            <label>
+              Budget Range
+              <select name="budget">
+                <option value="">Select one</option>
+                <option value="Under $1,500">Under $1,500</option>
+                <option value="$1,500 - $3,000">$1,500 - $3,000</option>
+                <option value="$3,000 - $5,500">$3,000 - $5,500</option>
+                <option value="$5,500+">$5,500+</option>
+              </select>
+            </label>
+          </div>
+
+          <label>
+            What do you need?
+            <textarea name="message" required placeholder="Tell me what kind of site you need, what feels broken right now, and what you want this project to accomplish."></textarea>
+          </label>
+
+          <button class="button" type="submit">Send Inquiry</button>
+        </form>
+        <p class="helper">
+          This form uses `formsubmit.co` as a static-site form handler. Before using it live, you should test one submission and verify the destination email.
+        </p>
+      </div>
+
+      <aside class="contact-card">
+        <h2>What helps</h2>
+        <p>Best first messages usually include:</p>
+        <ul>
+          <li>What your business does</li>
+          <li>Whether this is a new site or redesign</li>
+          <li>Your ideal timeline</li>
+          <li>A rough budget range</li>
+          <li>Any examples of sites you like or hate</li>
+        </ul>
+        <p class="helper">
+          If you later want this to stay entirely under your own domain and backend, I can swap this from a third-party handler to a custom form endpoint.
+        </p>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div>&copy; 2026 Jawsnapper Web Co.</div>
+    <div>Clear scopes. Better sites. Less guessing.</div>
+  </footer>
+</body>
+</html>
