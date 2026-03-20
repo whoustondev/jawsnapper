@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Jawsnapper Web Co. | Sites that bite.</title>
+  <title>Jawsnapper Web & Software Co. | Sites that bite.</title>
   <link rel="icon" href="jawsnapper-logo-actual.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -282,21 +282,22 @@
       border-bottom: 1px solid var(--line);
       overflow: hidden;
       background: rgba(255, 255, 255, 0.45);
+      position: relative;
     }
 
     .ticker-track {
-      display: flex;
-      min-width: max-content;
+      display: inline-flex;
+      gap: 28px;
+      min-width: 100%;
+      width: max-content;
       padding: 18px 0;
-      animation: drift 26s linear infinite;
+      animation: marquee 26s linear infinite;
     }
 
     .ticker-group {
       display: flex;
       align-items: center;
       gap: 28px;
-      flex-shrink: 0;
-      padding-right: 28px;
     }
 
     .ticker-item {
@@ -315,9 +316,15 @@
       object-fit: contain;
     }
 
-    @keyframes drift {
+    .ticker-track.track-b {
+      position: absolute;
+      top: 0;
+      left: 100%;
+    }
+
+    @keyframes marquee {
       from { transform: translateX(0); }
-      to { transform: translateX(-33.3333%); }
+      to { transform: translateX(-100%); }
     }
 
     .section {
@@ -617,7 +624,7 @@
           <a href="#about">About</a>
           <a href="#process">Process</a>
           <a href="pricing.html">Pricing</a>
-          <a href="#contact">Contact</a>
+          <a href="contact.html">Contact</a>
         </div>
         <a class="nav-cta" href="contact.html">Start a Project</a>
       </nav>
@@ -626,47 +633,42 @@
     <main id="top">
       <section class="hero">
         <div class="hero-copy">
-          <span class="eyebrow">Florida web design with teeth</span>
+          <span class="eyebrow">Central Florida code and web work</span>
           <h1>Sites that bite. Code that lands.</h1>
           <p>
-            Jawsnapper builds sharp, personality-driven websites for small businesses that need more than a stale template. Clean design, faster pages, stronger messaging, and a site that looks like somebody actually cared.
+            Jawsnapper builds solid websites and practical custom software for small businesses that need real code, not a pile of marketing fluff. The work is clean, fast, usable, and built to solve actual business problems.
           </p>
           <div class="hero-actions">
             <a class="button" href="contact.html">Book an intro call</a>
             <a class="button-secondary" href="#services">See what I do</a>
           </div>
           <p class="hero-note">
-            Built for owners who want a site that feels current, fast, and distinct without turning the process into a six-month ordeal.
+            Based in Lakeland and built to serve the stretch between Tampa and Orlando, with room for more niche software work when the problem is worth solving.
           </p>
         </div>
         <div class="hero-visual">
           <div class="hero-card">
             <img src="jawsnapper-logo-actual.png" alt="Jawsnapper logo">
             <div class="hero-badge">
-              <strong>Brand-first web work</strong>
-              <span>Positioning, page structure, visual polish, and implementation in one pass instead of splitting the work across five vendors.</span>
+              <strong>Code-first web work</strong>
+              <span>Websites, internal tools, small web apps, and custom features delivered without pretending this is a social-media agency.</span>
             </div>
           </div>
         </div>
       </section>
 
       <section class="ticker" aria-label="Jawsnapper brand highlights">
-        <div class="ticker-track">
-          <div class="ticker-group" aria-hidden="true">
+        <div class="ticker-track track-a" aria-hidden="true">
+          <div class="ticker-group">
             <span class="ticker-item"><img src="ChatGPT Image Aug 21, 2025, 01_11_13 PM.png" alt="">Fast</span>
             <span class="ticker-item"><img src="ChatGPT Image Aug 21, 2025, 01_11_13 PM.png" alt="">Bold</span>
             <span class="ticker-item"><img src="ChatGPT Image Aug 21, 2025, 01_11_13 PM.png" alt="">Clear</span>
             <span class="ticker-item"><img src="ChatGPT Image Aug 21, 2025, 01_11_13 PM.png" alt="">Custom</span>
             <span class="ticker-item"><img src="ChatGPT Image Aug 21, 2025, 01_11_13 PM.png" alt="">Practical</span>
           </div>
-          <div class="ticker-group" aria-hidden="true">
-            <span class="ticker-item"><img src="ChatGPT Image Aug 21, 2025, 01_11_13 PM.png" alt="">Fast</span>
-            <span class="ticker-item"><img src="ChatGPT Image Aug 21, 2025, 01_11_13 PM.png" alt="">Bold</span>
-            <span class="ticker-item"><img src="ChatGPT Image Aug 21, 2025, 01_11_13 PM.png" alt="">Clear</span>
-            <span class="ticker-item"><img src="ChatGPT Image Aug 21, 2025, 01_11_13 PM.png" alt="">Custom</span>
-            <span class="ticker-item"><img src="ChatGPT Image Aug 21, 2025, 01_11_13 PM.png" alt="">Practical</span>
-          </div>
-          <div class="ticker-group" aria-hidden="true">
+        </div>
+        <div class="ticker-track track-b" aria-hidden="true">
+          <div class="ticker-group">
             <span class="ticker-item"><img src="ChatGPT Image Aug 21, 2025, 01_11_13 PM.png" alt="">Fast</span>
             <span class="ticker-item"><img src="ChatGPT Image Aug 21, 2025, 01_11_13 PM.png" alt="">Bold</span>
             <span class="ticker-item"><img src="ChatGPT Image Aug 21, 2025, 01_11_13 PM.png" alt="">Clear</span>
@@ -681,25 +683,25 @@
           <h2>What Jawsnapper actually does</h2>
           <div class="section-copy">
             <p>
-              This is not a volume template mill. The offer is simple: build a site that looks professional, feels current, and helps a real business explain itself better online.
+              This is not a marketing agency and it is not a social-media shop. Jawsnapper writes code, builds dependable websites, and takes on practical custom software work when a business needs something more specific than a brochure site.
             </p>
           </div>
         </div>
         <div class="cards">
           <article class="card">
             <div class="card-index">01</div>
-            <h3>Custom Site Design</h3>
-            <p>Landing pages and business sites designed around your message, your customers, and the kind of trust your business needs to build quickly.</p>
+            <h3>Custom Websites</h3>
+            <p>Business sites, landing pages, and web builds that are fast, clear, and structurally sound instead of overloaded with template junk.</p>
           </article>
           <article class="card">
             <div class="card-index">02</div>
-            <h3>Performance Cleanup</h3>
-            <p>Faster load times, cleaner layouts, less template junk, and a site that feels responsive instead of bloated and half-finished.</p>
+            <h3>Custom Software</h3>
+            <p>Small internal tools, workflow helpers, web apps, and niche builds for businesses that know they need more than a standard website.</p>
           </article>
           <article class="card">
             <div class="card-index">03</div>
-            <h3>Practical Content Help</h3>
-            <p>Not just visuals. Page structure, section hierarchy, CTA placement, and copy direction so the site says something useful once it goes live.</p>
+            <h3>Cleanup and Improvements</h3>
+            <p>Performance fixes, code cleanup, layout repairs, feature additions, and practical improvements to sites or tools that already exist.</p>
           </article>
         </div>
       </section>
@@ -713,13 +715,13 @@
             <span class="eyebrow">About the shop</span>
             <h2>Small by design. Better because of it.</h2>
             <p>
-              Jawsnapper Web Co. is built for businesses that need something sharper than a drag-and-drop page but do not want the overhead and theater of a big agency engagement.
+              Jawsnapper is built for businesses that need someone who can actually write the code. Sometimes that means a strong website. Sometimes it means a custom feature, a small web app, or a tool that saves time internally.
             </p>
             <p>
-              The work leans on strong structure, direct messaging, and lean implementation. That means fewer layers, fewer handoffs, and less time spent translating what you want to three different people.
+              The company is based in Lakeland, Florida, with a natural lane into the small-business markets around Central Florida, Tampa, and Orlando. The work stays focused on implementation, structure, and practical software, not outsourced “brand presence” theater.
             </p>
             <p>
-              The goal is simple: make your site look like your business has its act together.
+              The goal is simple: build software and websites that are useful, stable, and easier to trust than what most small businesses are usually sold.
             </p>
             <div class="quote">
               Founder: <a href="https://willhouston.net" target="_blank" rel="noopener noreferrer">Will Houston</a><br>
@@ -764,7 +766,7 @@
             <span class="eyebrow">Get in touch</span>
             <h2>Need a site with more bite?</h2>
             <p>
-              If your current site feels dated, generic, slow, or just not very convincing, that is the right starting point. Jawsnapper is built for businesses that need a stronger web presence without overcomplicating the project.
+              If your current site feels dated, generic, slow, or stitched together, that is a good place to start. And if your business needs a custom tool or feature instead of more vague “online presence” advice, that is in bounds too.
             </p>
             <div class="contact-list">
               <div class="contact-item">
@@ -784,7 +786,7 @@
           <div class="cta-panel">
             <h2>Let’s make your site feel deliberate.</h2>
             <p>
-              Stronger homepage. Clearer offer. Better mobile experience. Faster pages. Less template residue. That is the lane.
+              Better code. Better websites. Practical custom builds. Less noise, less fluff, and fewer layers between the idea and the implementation.
             </p>
             <a class="button" href="contact.html">Email Jawsnapper</a>
           </div>
