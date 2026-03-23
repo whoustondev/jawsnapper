@@ -287,8 +287,8 @@
 
     .ticker-track {
       display: inline-flex;
+      align-items: center;
       gap: 28px;
-      min-width: 100%;
       width: max-content;
       padding: 18px 0;
       animation: marquee 26s linear infinite;
@@ -316,15 +316,9 @@
       object-fit: contain;
     }
 
-    .ticker-track.track-b {
-      position: absolute;
-      top: 0;
-      left: 100%;
-    }
-
     @keyframes marquee {
       from { transform: translateX(0); }
-      to { transform: translateX(-100%); }
+      to { transform: translateX(calc(-50% - 14px)); }
     }
 
     .section {
@@ -658,7 +652,7 @@
       </section>
 
       <section class="ticker" aria-label="Jawsnapper brand highlights">
-        <div class="ticker-track track-a" aria-hidden="true">
+        <div class="ticker-track" aria-hidden="true">
           <div class="ticker-group">
             <span class="ticker-item"><img src="ChatGPT Image Aug 21, 2025, 01_11_13 PM.png" alt="">Fast</span>
             <span class="ticker-item"><img src="ChatGPT Image Aug 21, 2025, 01_11_13 PM.png" alt="">Bold</span>
@@ -666,8 +660,6 @@
             <span class="ticker-item"><img src="ChatGPT Image Aug 21, 2025, 01_11_13 PM.png" alt="">Custom</span>
             <span class="ticker-item"><img src="ChatGPT Image Aug 21, 2025, 01_11_13 PM.png" alt="">Practical</span>
           </div>
-        </div>
-        <div class="ticker-track track-b" aria-hidden="true">
           <div class="ticker-group">
             <span class="ticker-item"><img src="ChatGPT Image Aug 21, 2025, 01_11_13 PM.png" alt="">Fast</span>
             <span class="ticker-item"><img src="ChatGPT Image Aug 21, 2025, 01_11_13 PM.png" alt="">Bold</span>
