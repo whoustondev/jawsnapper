@@ -8,6 +8,105 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Antonio:wght@400;500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root { --ink:#0d1820; --ocean:#0d5c78; --gold:#e3b15a; --white:#ffffff; --line:rgba(13,24,32,0.12); --shadow:0 20px 45px rgba(13,24,32,0.12); --max:1180px; }
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;font-family:Inter,sans-serif;color:var(--ink);background:radial-gradient(circle at top left,rgba(227,177,90,.18),transparent 32%),linear-gradient(180deg,#f8f2e8 0%,#f4f7f8 36%,#fff 100%)}
+    img{max-width:100%;display:block} a{color:inherit}
+    .site-header{position:sticky;top:0;z-index:100;backdrop-filter:blur(12px);background:rgba(255,255,255,.86);border-bottom:1px solid rgba(13,24,32,.08)}
+    .nav{max-width:var(--max);margin:0 auto;padding:18px 24px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{display:flex;align-items:center;gap:14px;text-decoration:none}
+    .brand img{width:48px;height:48px;object-fit:contain}
+    .brand-top,h1,h2,h3{font-family:Antonio,sans-serif;text-transform:uppercase;letter-spacing:.03em;margin:0;line-height:.98}
+    .brand-top{font-size:1.25rem;font-weight:700}
+    .nav-links{display:flex;gap:22px;font-size:.95rem}
+    .nav-links a{text-decoration:none;color:rgba(13,24,32,.76)}
+    .nav-cta,.button{display:inline-flex;align-items:center;justify-content:center;border-radius:999px;background:var(--ink);color:var(--white);text-decoration:none;font-weight:700}
+    .nav-cta{height:44px;padding:0 18px;font-weight:600}
+    .hero,.section,.site-footer{max-width:var(--max);margin:0 auto;padding-left:24px;padding-right:24px}
+    .hero{padding:48px 24px 40px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(280px,.9fr);gap:36px;align-items:center}
+    .eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:.85rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ocean);margin-bottom:18px}
+    h1{font-size:clamp(3rem,8vw,6.4rem);max-width:12ch}
+    .hero-copy p,.section-copy p,.bio-copy p,.contact-card p{font-size:1.05rem;line-height:1.75;color:rgba(13,24,32,.8)}
+    .hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px}
+    .button,.button-secondary{min-height:50px;padding:0 22px}
+    .button-secondary{border:1px solid rgba(13,24,32,.12);background:rgba(255,255,255,.7);color:var(--ink);display:inline-flex;align-items:center;justify-content:center;border-radius:999px;text-decoration:none;font-weight:700}
+    .hero-note{margin-top:20px;font-size:.92rem;color:rgba(13,24,32,.64)}
+    .hero-visual{min-height:420px}
+    .hero-card{position:relative;height:100%;border-radius:28px;overflow:hidden;box-shadow:var(--shadow)}
+    .hero-card img{width:100%;height:100%;object-fit:cover;min-height:420px}
+    .hero-badge{position:absolute;left:24px;right:24px;bottom:24px;padding:20px 22px;border-radius:18px;background:rgba(255,255,255,.92)}
+    .ticker{border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden;background:rgba(255,255,255,.45)}
+    .ticker-track{display:inline-flex;align-items:center;gap:28px;width:max-content;padding:18px 0;will-change:transform}
+    .ticker-group{display:flex;align-items:center;gap:28px;flex-shrink:0}
+    .ticker-item{display:inline-flex;align-items:center;gap:14px;font-family:Antonio,sans-serif;font-size:2rem;text-transform:uppercase;white-space:nowrap}
+    .ticker-item img{width:28px;height:28px;object-fit:contain}
+    .section{padding:72px 24px}
+    .section-head{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1fr);gap:28px;margin-bottom:28px}
+    .section-head h2{font-size:clamp(2.2rem,5vw,4.2rem)}
+    .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+    .card{padding:28px;border-radius:22px;background:rgba(255,255,255,.82);border:1px solid rgba(13,24,32,.08);box-shadow:var(--shadow)}
+    .card-index{font-family:Antonio,sans-serif;color:var(--ocean);margin-bottom:12px;letter-spacing:.16em}
+    .bio-grid,.contact-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:24px}
+    .bio-photo img{width:100%;min-height:360px;object-fit:cover;border-radius:26px}
+    .bio-copy,.contact-card,.cta-panel,.process-step{padding:28px;border-radius:24px}
+    .contact-card{background:rgba(255,255,255,.86);border:1px solid rgba(13,24,32,.08);box-shadow:var(--shadow)}
+    .process-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+    .process-step{border-top:2px solid var(--gold);background:rgba(255,255,255,.7)}
+    .cta-panel{background:linear-gradient(135deg,#0d1820,#11415a);color:#fff}
+    .cta-panel p{color:rgba(255,255,255,.82)}
+    .cta-panel .button{background:#fff;color:var(--ink)}
+    .site-footer{padding:26px 24px 44px;display:flex;justify-content:space-between;gap:16px;color:rgba(13,24,32,.62)}
+    @media(max-width:1024px){.hero,.section-head,.bio-grid,.contact-grid,.cards,.process-grid{grid-template-columns:1fr}}
+    @media(max-width:760px){.nav{flex-wrap:wrap}.nav-links{width:100%;order:3}.site-footer{flex-direction:column}}
+  </style>
 </head>
-<body>INDEX_PLACEHOLDER</body>
+<body>
+  <header class="site-header"><nav class="nav">
+    <a class="brand" href="#top"><img src="ChatGPT Image Aug 21, 2025, 01_11_13 PM.png" alt=""><span class="brand-top">Jawsnapper</span></a>
+    <div class="nav-links"><a href="#services">Services</a><a href="#about">About</a><a href="#process">Process</a><a href="pricing.html">Pricing</a><a href="contact.html">Contact</a></div>
+    <a class="nav-cta" href="contact.html">Get help</a>
+  </nav></header>
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">Lakeland systems, automation, and AI</span>
+        <h1>Systems with bite.</h1>
+        <p>Jawsnapper builds the systems a small business actually runs on. Automation, AI that does a real job, custom tools, and a website when that is part of the work. One person in Lakeland who can look at the mess and leave something that keeps running.</p>
+        <div class="hero-actions"><a class="button" href="contact.html">Tell me what is stuck</a><a class="button-secondary" href="#services">See the work</a></div>
+        <p class="hero-note">Based in Lakeland. Built for owners between Tampa and Orlando.</p>
+      </div>
+      <div class="hero-visual"><div class="hero-card"><img src="jawsnapper-straight-up.png" alt="Jawsnapper logo"><div class="hero-badge"><strong>Local. Technical. Useful.</strong><span>Automation, AI, custom tools, and sites when you need them.</span></div></div></div>
+    </section>
+    <section class="ticker" aria-label="highlights"><div class="ticker-track">
+      <div class="ticker-group"><span class="ticker-item"><img src="ChatGPT Image Aug 21, 2025, 01_11_13 PM.png" alt="">Automate</span><span class="ticker-item"><img src="ChatGPT Image Aug 21, 2025, 01_11_13 PM.png" alt="">Build</span><span class="ticker-item"><img src="ChatGPT Image Aug 21, 2025, 01_11_13 PM.png" alt="">Connect</span><span class="ticker-item"><img src="ChatGPT Image Aug 21, 2025, 01_11_13 PM.png" alt="">Ship</span><span class="ticker-item"><img src="ChatGPT Image Aug 21, 2025, 01_11_13 PM.png" alt="">Stay</span></div>
+      <div class="ticker-group"><span class="ticker-item"><img src="ChatGPT Image Aug 21, 2025, 01_11_13 PM.png" alt="">Automate</span><span class="ticker-item"><img src="ChatGPT Image Aug 21, 2025, 01_11_13 PM.png" alt="">Build</span><span class="ticker-item"><img src="ChatGPT Image Aug 21, 2025, 01_11_13 PM.png" alt="">Connect</span><span class="ticker-item"><img src="ChatGPT Image Aug 21, 2025, 01_11_13 PM.png" alt="">Ship</span><span class="ticker-item"><img src="ChatGPT Image Aug 21, 2025, 01_11_13 PM.png" alt="">Stay</span></div>
+    </div></section>
+    <section class="section" id="services"><div class="section-head"><h2>What I actually take on</h2><div class="section-copy"><p>Not a marketing agency. Automation, AI that does a job, and software when the business needs something built.</p></div></div>
+      <div class="cards">
+        <article class="card"><div class="card-index">01</div><h3>Automation</h3><p>Take the repeat work out of the week. Forms, follow-up, calendars, reports, and glue between tools you already pay for.</p></article>
+        <article class="card"><div class="card-index">02</div><h3>AI that does a job</h3><p>Not a chatbot demo. Intake, documents, and internal tools that save hours, then get out of the way.</p></article>
+        <article class="card"><div class="card-index">03</div><h3>Sites and software</h3><p>A real website or a small custom tool when that is part of the system.</p></article>
+      </div>
+    </section>
+    <section class="section" id="about"><div class="bio-grid">
+      <div class="bio-photo"><img src="jawsnapper-straight-up.png" alt="Jawsnapper logo"></div>
+      <div class="bio-copy"><span class="eyebrow">About the shop</span><h2>Your neighborhood systems person.</h2><p>One operator in Lakeland. If the work is stuck in texts, paper, or a half-finished tool, that is the job.</p><p>Websites still happen when they are part of the system. They are not the whole company anymore.</p><p>Founder: <a href="https://willhouston.net">Will Houston</a></p></div>
+    </div></section>
+    <section class="section" id="process"><div class="section-head"><h2>How the work runs</h2><div class="section-copy"><p>Look, cut, build, stay.</p></div></div>
+      <div class="process-grid">
+        <div class="process-step"><strong>Look</strong><p>How the work moves today.</p></div>
+        <div class="process-step"><strong>Cut</strong><p>The smallest change that removes the most pain.</p></div>
+        <div class="process-step"><strong>Build</strong><p>Automation, AI, a tool, or a site.</p></div>
+        <div class="process-step"><strong>Stay</strong><p>It ships. I stay reachable.</p></div>
+      </div>
+    </section>
+    <section class="section" id="contact"><div class="contact-grid">
+      <div class="contact-card"><span class="eyebrow">Get in touch</span><h2>Need a system with more bite?</h2><p>Email <a href="contact.html">info@jawsnapper.com</a></p></div>
+      <div class="cta-panel"><h2>Tell me what is stuck.</h2><p>Real systems. Local hands.</p><a class="button" href="contact.html">Email Jawsnapper</a></div>
+    </div></section>
+  </main>
+  <footer class="site-footer"><div>&copy; 2026 Jawsnapper. Lakeland, Florida.</div><div>Systems, automation, and AI.</div></footer>
+  <script src="ticker.js"></script>
+</body>
 </html>
