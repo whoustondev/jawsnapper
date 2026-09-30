@@ -12,7 +12,7 @@ jobs:
       - uses: actions/checkout@v6
 
       - name: Upload site via SFTP
-        uses: wlixcc/SFTP-Deploy-Action@v1.2.4
+        uses: wlixcc/SFTP-Deploy-Action@v1.2.6
         with:
           username: ${{ secrets.IONOS_USERNAME }}
           server: ${{ secrets.IONOS_HOST }}
@@ -20,5 +20,6 @@ jobs:
           password: ${{ secrets.IONOS_PASSWORD }}
           local_path: './'
           remote_path: ${{ secrets.IONOS_REMOTE_DIR }}
+          rsyncArgs: '--exclude=.git --exclude=.github --exclude=.gitignore'
           sftpArgs: '-o ConnectTimeout=10'
           delete_remote_files: false
