@@ -67,14 +67,7 @@
     stage.addEventListener("touchmove", (e) => e.preventDefault(), {passive: false});
     stage.addEventListener("gesturestart", (e) => e.preventDefault());
   }
-  if (pad) pad.addEventListener("pointerdown", (e) => { e.preventDefault(); act(dirFrom(pad, e.clientX, e.clientY)); });
-  let sx = 0, sy = 0;
-  canvas.addEventListener("pointerdown", (e) => { sx = e.clientX; sy = e.clientY; });
-  canvas.addEventListener("pointerup", (e) => {
-    const dx = e.clientX - sx, dy = e.clientY - sy;
-    if (Math.hypot(dx, dy) < 18) act("up");
-    else act(Math.abs(dx) > Math.abs(dy) ? (dx > 0 ? "right" : "left") : (dy > 0 ? "down" : "up"));
-  });
+  if (pad) pad.addEventListener("click", (e) => act(dirFrom(pad, e.clientX, e.clientY)));
   window.addEventListener("keydown", (e) => {
     if (!running) return;
     if (e.key === "ArrowLeft") act("left");
