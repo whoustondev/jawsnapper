@@ -2,34 +2,25 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
-  <meta name="apple-mobile-web-app-capable" content="yes">
-  <title>Stack | Will Houston</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Games | Will Houston</title>
   <link href="https://fonts.googleapis.com/css2?family=Antonio:wght@500;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="site.css">
-  <script>
-    document.addEventListener("touchstart", function (e) { if (e.touches.length > 1) e.preventDefault(); }, {passive: false});
-    document.addEventListener("touchmove", function (e) { e.preventDefault(); }, {passive: false});
-    document.addEventListener("gesturestart", function (e) { e.preventDefault(); });
-    document.addEventListener("gesturechange", function (e) { e.preventDefault(); });
-    var last = 0;
-    document.addEventListener("touchend", function (e) {
-      var now = Date.now();
-      if (now - last < 350) e.preventDefault();
-      last = now;
-    }, {passive: false});
-  </script>
 </head>
-<body class="play">
+<body>
   <nav class="nav">
     <a class="brand" href="index.html">Will Houston</a>
-    <div class="links"><a href="index.html">Back</a></div>
+    <button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <div class="links"><a href="index.html">Home</a><a href="work.html">Work</a><a class="on" href="games.html">Games</a><a href="contact.php">Contact</a></div>
   </nav>
-  <main class="stage">
-    <canvas id="stack" width="240" height="384"></canvas>
-    <button class="button" id="start" type="button">Start</button>
-    <div class="plus" id="pad" aria-label="Arrow pad"></div>
+  <main class="wrap">
+    <section class="band" style="margin-top:28px">
+      <h1>Stack</h1>
+      <p>The game opens on its own page so a zoom cannot trap you on the site. Back brings you here.</p>
+      <p><a class="button" href="stack.html">Play</a></p>
+    </section>
   </main>
-  <script src="games.js"></script>
+  <footer>Draft for willhouston.net.</footer>
+  <script src="nav.js"></script>
 </body>
 </html>
