@@ -4,55 +4,61 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Work | Will Houston</title>
-  <link href="https://fonts.googleapis.com/css2?family=Antonio:wght@500;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="site.css">
-  <style>
-    .thumb{height:160px;border-radius:14px;overflow:hidden;background:#f3efe6;margin-bottom:14px;display:flex;align-items:center;justify-content:center}
-    .thumb img{width:100%;height:100%;object-fit:cover}
-    .thumb.doc{background:#143246}
-    .thumb.doc svg{width:72px;height:72px}
-  </style>
 </head>
 <body>
   <nav class="nav">
     <a class="brand" href="index.html">Will Houston</a>
+    <button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
     <div class="links"><a href="index.html">Home</a><a class="on" href="work.html">Work</a><a href="games.html">Games</a><a href="contact.php">Contact</a></div>
   </nav>
   <main class="wrap">
-    <h1>Work</h1>
-    <p>Three things worth opening. One is an API. One is a site I built. One is a template, labeled as a template.</p>
+    <section class="band" style="margin-top:28px">
+      <h1>Work</h1>
+      <p>Three things worth opening. One is an API. One is a site I built. One is a template, labeled as a template.</p>
+    </section>
     <div class="grid">
       <article class="card">
-        <div class="thumb"><img src="https://willhouston.net/images/florida-lottery.jpeg" alt="Florida Lottery"></div>
-        <div class="kicker">API, Google Cloud Run</div>
-        <h3>Florida Lottery API</h3>
-        <p>A small page on top of an API that talks to the Florida Lottery site. The page is the proof. The API is the work.</p>
-        <p class="note">First open can take 30 to 60 seconds. It sleeps when nobody is using it, on the cheap Google Cloud tier, so the bill stays small. Wait. It is not broken.</p>
-        <p><a href="https://proj-fla-lotto-188715981166.us-east1.run.app">Open the demo</a></p>
+        <div class="thumb"><img src="lotto.jpg" alt="Florida Lottery"></div>
+        <div class="body">
+          <div class="kicker">API, Google Cloud Run</div>
+          <h3>Florida Lottery API</h3>
+          <p>A small page on top of an API that talks to the Florida Lottery site. The page is the proof. The API is the work.</p>
+          <p class="note">First open can take 30 to 60 seconds. It sleeps when nobody is using it, on the cheap Google Cloud tier, so the bill stays small. Wait. It is not broken.</p>
+          <p><a href="https://proj-fla-lotto-188715981166.us-east1.run.app">Open the demo</a></p>
+        </div>
       </article>
       <article class="card">
         <div class="thumb"><img src="../jawsnapper-straight-up.png" alt="Jawsnapper logo"></div>
-        <div class="kicker">Static HTML</div>
-        <h3>Jawsnapper</h3>
-        <p>Company site for software, automation, and AI. Plain HTML, no theme.</p>
-        <p><a href="../index.html">Open Jawsnapper</a></p>
+        <div class="body">
+          <div class="kicker">Static HTML</div>
+          <h3>Jawsnapper</h3>
+          <p>Company site for software, automation, and AI. Plain HTML, no theme.</p>
+          <p><a href="../index.html">Open Jawsnapper</a></p>
+        </div>
       </article>
       <article class="card">
-        <div class="thumb"><img src="https://willhouston.net/brew-bros/assets/images/brew-bros-copy.png" alt="Brew Bros logo"></div>
-        <div class="kicker">Adapted template</div>
-        <h3>Brew Bros Coffee</h3>
-        <p>Fictitious coffee shop. A free template, adapted. Not original work and not a client.</p>
-        <p><a href="https://willhouston.net/brew-bros/index.html">Open Brew Bros</a></p>
+        <div class="thumb"><img src="brew.jpg" alt="Brew Bros logo"></div>
+        <div class="body">
+          <div class="kicker">Adapted template</div>
+          <h3>Brew Bros Coffee</h3>
+          <p>Fictitious coffee shop. A free template, adapted. Not original work and not a client.</p>
+          <p><a href="https://willhouston.net/brew-bros/index.html">Open Brew Bros</a></p>
+        </div>
       </article>
       <article class="card">
-        <div class="thumb doc" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none"><rect x="14" y="8" width="30" height="48" rx="3" fill="#f7f4ee"/><path d="M34 8v12h12" stroke="#0d1820" stroke-width="2"/><path d="M22 30h16M22 38h16M22 46h10" stroke="#0d5c78" stroke-width="2"/></svg></div>
-        <div class="kicker">PDF</div>
-        <h3>Resume</h3>
-        <p>The current PDF, still hosted on willhouston.net.</p>
-        <p><a href="https://willhouston.net/will-houston-resume-2.0.pdf">Download resume</a></p>
+        <div class="thumb" style="background:#1d4e5f"><svg viewBox="0 0 64 64" width="72" height="72" fill="none" aria-hidden="true"><rect x="14" y="8" width="30" height="48" rx="3" fill="#f4efe6"/><path d="M34 8v12h12" stroke="#14110e" stroke-width="2"/><path d="M22 30h16M22 38h16M22 46h10" stroke="#1d4e5f" stroke-width="2"/></svg></div>
+        <div class="body">
+          <div class="kicker">PDF</div>
+          <h3>Resume</h3>
+          <p>The current PDF, still hosted on willhouston.net.</p>
+          <p><a href="https://willhouston.net/will-houston-resume-2.0.pdf">Download resume</a></p>
+        </div>
       </article>
     </div>
   </main>
   <footer>Draft for willhouston.net.</footer>
+  <script src="nav.js"></script>
 </body>
 </html>
