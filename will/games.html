@@ -16,17 +16,12 @@
   <main class="wrap">
     <section class="band" style="margin-top:28px">
       <h1>Stack</h1>
-      <p>A falling-blocks game. Nothing runs until you start it. Up rotates. Double-tap zoom is off on this page.</p>
+      <p>Swipe the board. Left and right move. Tap rotates. Swipe down drops. The plus does the same thing.</p>
       <p><button class="button" id="start" type="button">Start</button></p>
     </section>
     <article class="card"><div class="body">
       <canvas id="stack" width="240" height="384"></canvas>
-      <div class="pad" id="pad">
-        <button type="button" data-act="up">Up</button>
-        <button type="button" data-act="left">Left</button>
-        <button type="button" data-act="down">Down</button>
-        <button type="button" data-act="right">Right</button>
-      </div>
+      <div class="plus" id="pad" aria-label="Arrow pad"></div>
     </div></article>
     <p><a class="button" href="games.js" download>Download games.js</a></p>
   </main>
