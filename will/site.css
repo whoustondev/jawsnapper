@@ -36,6 +36,16 @@ input,textarea{font:inherit;padding:12px 14px;border-radius:12px;border:1px soli
 .note{font-size:.9rem;color:rgba(13,24,32,.62)}
 footer{max-width:var(--max);margin:0 auto;padding:0 22px 36px;color:rgba(13,24,32,.55);font-size:.9rem}
 canvas{background:#10202b;border-radius:16px;width:100%;max-width:420px;touch-action:none}
+.swap{color:var(--ocean);display:inline-block;min-width:8ch}
+.card{transition:transform .25s ease, box-shadow .25s ease}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(13,24,32,.12)}
+.shot{position:relative}
+.shot:after{content:"";position:absolute;inset:auto 16px 16px 16px;height:4px;border-radius:99px;background:linear-gradient(90deg,var(--gold),var(--ocean),var(--gold));background-size:200% 100%;animation:shine 3.5s linear infinite}
+@keyframes shine{to{background-position:200% 0}}
+.tools span{transition:transform .2s ease, background .2s ease}
+.tools span:hover{transform:translateY(-3px);background:var(--gold)}
+.button{transition:transform .2s ease}
+.button:hover{transform:translateY(-2px)}
 @media(max-width:800px){
   .burger{display:block}
   .links{display:none;position:absolute;top:68px;left:12px;right:12px;flex-direction:column;background:#fff;border:1px solid rgba(13,24,32,.1);border-radius:16px;padding:8px}
