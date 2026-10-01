@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Games | Will Houston</title>
+  <link href="https://fonts.googleapis.com/css2?family=Antonio:wght@500;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <nav class="nav">
+    <a class="brand" href="index.html">Will Houston</a>
+    <div class="links"><a href="index.html">Home</a><a href="work.html">Work</a><a class="on" href="games.html">Games</a><a href="contact.php">Contact</a></div>
+  </nav>
+  <main class="wrap">
+    <h1>Two small games.</h1>
+    <p>Snake, and a falling-blocks game. Arrows or WASD. On a phone, tap the side you want the snake to go. The source is one file.</p>
+    <div class="grid">
+      <article class="card"><h3>Snake</h3><canvas id="snake" width="400" height="400"></canvas></article>
+      <article class="card"><h3>Stack</h3><p class="note">Arrows. Up rotates.</p><canvas id="stack" width="240" height="384"></canvas></article>
+    </div>
+    <p><a class="button" href="games.js" download>Download games.js</a></p>
+  </main>
+  <footer>Draft for willhouston.net.</footer>
+  <script src="games.js"></script>
+</body>
+</html>
