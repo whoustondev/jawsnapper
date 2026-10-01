@@ -52,10 +52,16 @@
     timer = setInterval(drop, 500);
   }
   startBtn.addEventListener("click", start);
-  document.getElementById("left").addEventListener("click", () => running && nudge(-1));
-  document.getElementById("right").addEventListener("click", () => running && nudge(1));
-  document.getElementById("rotate").addEventListener("click", () => running && rotate());
-  document.getElementById("down").addEventListener("click", () => running && drop());
+  document.getElementById("pad").addEventListener("pointerdown", (e) => {
+    const act = e.target.dataset && e.target.dataset.act;
+    if (!act) return;
+    e.preventDefault();
+    if (!running) return;
+    if (act === "left") nudge(-1);
+    if (act === "right") nudge(1);
+    if (act === "up") rotate();
+    if (act === "down") drop();
+  });
   window.addEventListener("keydown", (e) => {
     if (!running) return;
     if (e.key === "ArrowLeft") nudge(-1);
