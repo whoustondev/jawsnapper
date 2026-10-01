@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <title>Stack | Will Houston</title>
+  <link href="https://fonts.googleapis.com/css2?family=Antonio:wght@500;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body class="play">
+  <a class="leave" href="games.html">Back</a>
+  <main class="stage" id="stage">
+    <canvas id="stack" width="240" height="384"></canvas>
+    <button class="button" id="start" type="button">Start</button>
+    <div class="plus" id="pad" aria-label="Arrow pad"></div>
+  </main>
+  <script>
+    var stage = document.getElementById("stage");
+    stage.addEventListener("touchmove", function (e) { e.preventDefault(); }, {passive: false});
+    stage.addEventListener("gesturestart", function (e) { e.preventDefault(); });
+  </script>
+  <script src="games.js"></script>
+</body>
+</html>
