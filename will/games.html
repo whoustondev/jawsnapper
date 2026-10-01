@@ -15,13 +15,19 @@
   </nav>
   <main class="wrap">
     <section class="band" style="margin-top:28px">
-      <h1>Two small games.</h1>
-      <p>Snake, and a falling-blocks game. Arrows or WASD. On a phone, tap the side you want the snake to go. The source is one file.</p>
+      <h1>Stack</h1>
+      <p>A falling-blocks game. Nothing runs until you start it. On a phone, use the buttons.</p>
     </section>
-    <div class="grid">
-      <article class="card"><div class="body"><h3>Snake</h3><canvas id="snake" width="400" height="400"></canvas></div></article>
-      <article class="card"><div class="body"><h3>Stack</h3><p class="note">Arrows. Up rotates.</p><canvas id="stack" width="240" height="384"></canvas></div></article>
-    </div>
+    <article class="card"><div class="body">
+      <canvas id="stack" width="240" height="384"></canvas>
+      <div class="actions">
+        <button class="button" id="start" type="button">Start</button>
+        <button class="button secondary" id="left" type="button">Left</button>
+        <button class="button secondary" id="rotate" type="button">Rotate</button>
+        <button class="button secondary" id="right" type="button">Right</button>
+        <button class="button secondary" id="down" type="button">Down</button>
+      </div>
+    </div></article>
     <p><a class="button" href="games.js" download>Download games.js</a></p>
   </main>
   <footer>Draft for willhouston.net.</footer>
