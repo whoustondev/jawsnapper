@@ -1,6 +1,7 @@
 (() => {
   const canvas = document.getElementById("stack");
   const startBtn = document.getElementById("start");
+  const pad = document.getElementById("pad");
   if (!canvas || !startBtn) return;
   const ctx = canvas.getContext("2d");
   const cols = 10, rows = 16, size = 24;
@@ -28,13 +29,18 @@
   }
   function rotate() {
     const s = piece.s[0].map((_, i) => piece.s.map(row => row[i]).reverse());
-    const old = piece.s;
-    piece.s = s;
-    if (hit(piece, 0, 0)) piece.s = old;
-    draw();
+    const old = piece.s; piece.s = s; if (hit(piece, 0, 0)) piece.s = old; draw();
   }
   function nudge(dx) { if (!hit(piece, dx, 0)) piece.x += dx; draw(); }
   function drop() { if (hit(piece, 0, 1)) lock(); else piece.y++; draw(); }
+  function hard() { while (!hit(piece, 0, 1)) piece.y++; lock(); }
+  function act(dir) {
+    if (!running) return;
+    if (dir === "left") nudge(-1);
+    if (dir === "right") nudge(1);
+    if (dir === "up") rotate();
+    if (dir === "down") hard();
+  }
   function draw() {
     ctx.fillStyle = "#10202b";
     ctx.fillRect(0, 0, canvas.width, canvas.height);
@@ -46,28 +52,30 @@
   function stop() { running = false; clearInterval(timer); startBtn.textContent = "Start"; draw(); }
   function start() {
     if (running) return;
-    fresh();
-    running = true;
-    startBtn.textContent = "Running";
-    timer = setInterval(drop, 500);
+    fresh(); running = true; startBtn.textContent = "Running"; timer = setInterval(drop, 520);
+  }
+  function dirFrom(el, x, y) {
+    const r = el.getBoundingClientRect();
+    const dx = x - (r.left + r.width / 2);
+    const dy = y - (r.top + r.height / 2);
+    if (Math.abs(dx) < 24 && Math.abs(dy) < 24) return "up";
+    return Math.abs(dx) > Math.abs(dy) ? (dx > 0 ? "right" : "left") : (dy > 0 ? "down" : "up");
   }
   startBtn.addEventListener("click", start);
-  document.getElementById("pad").addEventListener("pointerdown", (e) => {
-    const act = e.target.dataset && e.target.dataset.act;
-    if (!act) return;
-    e.preventDefault();
-    if (!running) return;
-    if (act === "left") nudge(-1);
-    if (act === "right") nudge(1);
-    if (act === "up") rotate();
-    if (act === "down") drop();
+  if (pad) pad.addEventListener("pointerdown", (e) => { e.preventDefault(); act(dirFrom(pad, e.clientX, e.clientY)); });
+  let sx = 0, sy = 0;
+  canvas.addEventListener("pointerdown", (e) => { sx = e.clientX; sy = e.clientY; });
+  canvas.addEventListener("pointerup", (e) => {
+    const dx = e.clientX - sx, dy = e.clientY - sy;
+    if (Math.hypot(dx, dy) < 18) act("up");
+    else act(Math.abs(dx) > Math.abs(dy) ? (dx > 0 ? "right" : "left") : (dy > 0 ? "down" : "up"));
   });
   window.addEventListener("keydown", (e) => {
     if (!running) return;
-    if (e.key === "ArrowLeft") nudge(-1);
-    if (e.key === "ArrowRight") nudge(1);
-    if (e.key === "ArrowUp") rotate();
-    if (e.key === "ArrowDown") drop();
+    if (e.key === "ArrowLeft") act("left");
+    if (e.key === "ArrowRight") act("right");
+    if (e.key === "ArrowUp") act("up");
+    if (e.key === "ArrowDown") act("down");
   });
   fresh();
 })();
