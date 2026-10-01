@@ -29,7 +29,7 @@
     .hero{padding:48px 24px 40px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(280px,.9fr);gap:36px;align-items:center}
     .eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:.85rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ocean);margin-bottom:18px}
     h1{font-size:clamp(3rem,8vw,6.4rem);max-width:12ch}
-    .hero-copy p,.section-copy p,.bio-copy p,.contact-card p{font-size:1.05rem;line-height:1.75;color:rgba(13,24,32,.8)}
+    .hero-copy p,.section-copy p,.bio-copy p,.contact-card p,.sample p{font-size:1.05rem;line-height:1.75;color:rgba(13,24,32,.8)}
     .hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px}
     .button,.button-secondary{min-height:50px;padding:0 22px}
     .button-secondary{border:1px solid rgba(13,24,32,.12);background:rgba(255,255,255,.7);color:var(--ink);display:inline-flex;align-items:center;justify-content:center;border-radius:999px;text-decoration:none;font-weight:700}
@@ -46,9 +46,11 @@
     .section{padding:72px 24px}
     .section-head{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1fr);gap:28px;margin-bottom:28px}
     .section-head h2{font-size:clamp(2.2rem,5vw,4.2rem)}
-    .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
-    .card{padding:28px;border-radius:22px;background:rgba(255,255,255,.82);border:1px solid rgba(13,24,32,.08);box-shadow:var(--shadow)}
-    .card-index{font-family:Antonio,sans-serif;color:var(--ocean);margin-bottom:12px;letter-spacing:.16em}
+    .cards,.sample-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+    .sample-grid{grid-template-columns:1fr 1fr}
+    .card,.sample-panel{padding:28px;border-radius:22px;background:rgba(255,255,255,.82);border:1px solid rgba(13,24,32,.08);box-shadow:var(--shadow)}
+    .card-index,.sample-label{font-family:Antonio,sans-serif;color:var(--ocean);margin-bottom:12px;letter-spacing:.16em}
+    .sample-panel ul{margin:12px 0 0;padding-left:18px;line-height:1.7;color:rgba(13,24,32,.8)}
     .bio-grid,.contact-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:24px}
     .bio-photo img{width:100%;min-height:360px;object-fit:cover;border-radius:26px}
     .bio-copy,.contact-card,.cta-panel,.process-step{padding:28px;border-radius:24px}
@@ -59,7 +61,7 @@
     .cta-panel p{color:rgba(255,255,255,.82)}
     .cta-panel .button{background:#fff;color:var(--ink)}
     .site-footer{padding:26px 24px 44px;display:flex;justify-content:space-between;gap:16px;color:rgba(13,24,32,.62)}
-    @media(max-width:1024px){.hero,.section-head,.bio-grid,.contact-grid,.cards,.process-grid{grid-template-columns:1fr}}
+    @media(max-width:1024px){.hero,.section-head,.bio-grid,.contact-grid,.cards,.process-grid,.sample-grid{grid-template-columns:1fr}}
     @media(max-width:760px){.nav{flex-wrap:wrap}.nav-links{width:100%;order:3}.site-footer{flex-direction:column}}
   </style>
 </head>
@@ -68,7 +70,7 @@
     <a class="brand" href="#top"><img src="ChatGPT Image Aug 21, 2025, 01_11_13 PM.png" alt="">
       <span class="brand-text"><span class="brand-top">Jawsnapper</span><span class="brand-bottom">Software, automation, and AI</span></span>
     </a>
-    <div class="nav-links"><a href="#services">Services</a><a href="#about">About</a><a href="#process">Process</a><a href="pricing.html">Pricing</a><a href="contact.html">Contact</a></div>
+    <div class="nav-links"><a href="#services">Services</a><a href="#sample">Sample</a><a href="#about">About</a><a href="pricing.html">Pricing</a><a href="contact.html">Contact</a></div>
     <a class="nav-cta" href="contact.html">Get help</a>
   </nav></header>
   <main id="top">
@@ -77,7 +79,7 @@
         <span class="eyebrow">Lakeland software, automation, and AI</span>
         <h1>Software with bite.</h1>
         <p>Jawsnapper builds software and automation for Central Florida businesses &mdash; including the AI that actually does a job. Custom tools, practical automation, and a website when that is part of the work.</p>
-        <div class="hero-actions"><a class="button" href="contact.html">Tell us what is stuck</a><a class="button-secondary" href="#services">See the work</a></div>
+        <div class="hero-actions"><a class="button" href="contact.html">Tell us what is stuck</a><a class="button-secondary" href="#sample">See a sample</a></div>
         <p class="hero-note">All byte. No bark. Based in Lakeland, built for shops between Tampa and Orlando.</p>
       </div>
       <div class="hero-visual"><div class="hero-card"><img src="jawsnapper-straight-up.png" alt="Jawsnapper logo"><div class="hero-badge"><strong>All byte. No bark.</strong><span>Software, automation, and AI for businesses that are tired of doing the same work by hand.</span></div></div></div>
@@ -86,6 +88,30 @@
       <div class="ticker-group"><span class="ticker-item"><img src="ChatGPT Image Aug 21, 2025, 01_11_13 PM.png" alt="">Automate</span><span class="ticker-item"><img src="ChatGPT Image Aug 21, 2025, 01_11_13 PM.png" alt="">Build</span><span class="ticker-item"><img src="ChatGPT Image Aug 21, 2025, 01_11_13 PM.png" alt="">Connect</span><span class="ticker-item"><img src="ChatGPT Image Aug 21, 2025, 01_11_13 PM.png" alt="">Ship</span><span class="ticker-item"><img src="ChatGPT Image Aug 21, 2025, 01_11_13 PM.png" alt="">Stay</span></div>
       <div class="ticker-group"><span class="ticker-item"><img src="ChatGPT Image Aug 21, 2025, 01_11_13 PM.png" alt="">Automate</span><span class="ticker-item"><img src="ChatGPT Image Aug 21, 2025, 01_11_13 PM.png" alt="">Build</span><span class="ticker-item"><img src="ChatGPT Image Aug 21, 2025, 01_11_13 PM.png" alt="">Connect</span><span class="ticker-item"><img src="ChatGPT Image Aug 21, 2025, 01_11_13 PM.png" alt="">Ship</span><span class="ticker-item"><img src="ChatGPT Image Aug 21, 2025, 01_11_13 PM.png" alt="">Stay</span></div>
     </div></section>
+    <section class="section" id="sample">
+      <div class="section-head">
+        <h2>A sample, not a client.</h2>
+        <div class="section-copy"><p>No fake logos. This is the kind of mess Jawsnapper is built for, written as a sample so you can see the shape of the work.</p></div>
+      </div>
+      <div class="sample-grid">
+        <article class="sample-panel">
+          <div class="sample-label">THE MESS</div>
+          <h3>Four rentals. A gutter route. Four spreadsheets.</h3>
+          <p>She keeps four houses in Polk County and a gutter-cleaning route on the side. Rent is one sheet. Repairs are another. Who paid is a third. Gutter jobs are a fourth. Two email accounts. A tenant texts about a leak. A gutter customer emails the other inbox. Friday night is copying rows so nothing gets missed.</p>
+        </article>
+        <article class="sample-panel">
+          <div class="sample-label">WHAT GETS BUILT</div>
+          <h3>One list. The copying stops.</h3>
+          <p>Not a new app to learn. The sheets stay hers.</p>
+          <ul>
+            <li>Rent due, repairs, and gutter jobs land on one list.</li>
+            <li>A tenant text or form becomes a repair, not a lost email.</li>
+            <li>A gutter request lands on that same list with a date.</li>
+            <li>A reminder goes out if rent is late or a job has no date.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
     <section class="section" id="services"><div class="section-head"><h2>What Jawsnapper takes on</h2><div class="section-copy"><p>Not a marketing agency. Jawsnapper builds software, wires automation, and puts AI on real jobs.</p></div></div>
       <div class="cards">
         <article class="card"><div class="card-index">01</div><h3>Automation</h3><p>Take the repeat work out of the week. Forms, follow-up, calendars, reports, and glue between tools a business already pays for.</p></article>
