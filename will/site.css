@@ -44,8 +44,8 @@ form{display:grid;gap:10px}
 input,textarea{font:inherit;padding:12px 14px;border-radius:12px;border:1px solid rgba(13,24,32,.16)}
 .note{font-size:.9rem;color:rgba(13,24,32,.62)}
 footer{max-width:var(--max);margin:0 auto;padding:0 22px 36px;color:rgba(13,24,32,.55);font-size:.9rem}
-body.play{height:100dvh;overflow:hidden;touch-action:none}
-body.play .wrap{height:calc(100dvh - 70px);overflow:hidden}
+body.play{position:fixed;inset:0;height:100dvh;overflow:hidden;touch-action:none}
+body.play .stage{display:flex;flex-direction:column;align-items:center;gap:12px;padding:12px}
 .plus,.play canvas{touch-action:none}
 .plus{width:220px;height:220px;margin-top:16px;border-radius:28px;touch-action:none;background:
   linear-gradient(#0d1820,#0d1820) center/72px 100% no-repeat,
