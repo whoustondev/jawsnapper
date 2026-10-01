@@ -21,17 +21,20 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Contact | Will Houston</title>
-  <link href="https://fonts.googleapis.com/css2?family=Antonio:wght@500;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="site.css">
 </head>
 <body>
   <nav class="nav">
     <a class="brand" href="index.html">Will Houston</a>
+    <button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
     <div class="links"><a href="index.html">Home</a><a href="work.html">Work</a><a href="games.html">Games</a><a class="on" href="contact.php">Contact</a></div>
   </nav>
   <main class="wrap">
-    <h1>Contact</h1>
-    <p>The old template form was never hooked up. This one sends through the host. If the host blocks it, the email link still works.</p>
+    <section class="band" style="margin-top:28px">
+      <h1>Contact</h1>
+      <p>The old template form was never hooked up. This one sends through the host. If the host blocks it, the email link still works.</p>
+    </section>
     <?php if ($sent): ?><p class="ok">Sent. I will reply from whoustondev@gmail.com.</p><?php endif; ?>
     <?php if ($error): ?><p class="note"><?php echo htmlspecialchars($error); ?></p><?php endif; ?>
     <form method="post" action="contact.php">
@@ -43,5 +46,6 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
     <p><a href="mailto:whoustondev@gmail.com">whoustondev@gmail.com</a></p>
   </main>
   <footer>Draft for willhouston.net.</footer>
+  <script src="nav.js"></script>
 </body>
 </html>
