@@ -311,3 +311,107 @@ body.play .stage{display:flex;flex-direction:column;align-items:center;gap:12px;
 @media (min-width:801px) and (max-width:1099px){
   .projects{grid-template-columns:1fr}
 }
+
+/* First years full time chapter */
+.modern-art{padding:14px 18px 10px;border-radius:24px;background:rgba(255,255,255,.55);border:1px solid rgba(13,24,32,.06)}
+.modern-art svg{display:block;width:100%;height:auto;overflow:visible}
+.modern-art .m{display:none}
+.modern-svg .tile-bg{fill:#fff;stroke:#0d1820;stroke-width:2.5}
+.modern-svg .tile-hd{fill:#0d5c78;opacity:.85}
+.modern-svg .cl{transition:none}
+.modern-svg .cl-old{fill:#d9a25a}
+.modern-svg .cl-new{fill:#0d5c78}
+.modern-svg .crack{fill:none;stroke:#0d1820;stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round}
+.modern-svg .svc-links line{stroke:#0d5c78;stroke-width:2.5;stroke-dasharray:7 6;opacity:.7}
+.modern-svg .svc-links circle{fill:#f6f2ea;stroke:#0d5c78;stroke-width:2.5}
+.modern-svg .pybadge rect{fill:#0d1820}
+.modern-svg .pybadge text{font-family:Antonio,sans-serif;font-size:24px;letter-spacing:.04em;fill:#f8f2e8}
+.modern-svg .pybadge .arr{fill:#e3b15a}
+.m.modern-svg .pybadge text{font-size:21px}
+/* finished scene (also the reduced-motion state) */
+.modern-svg .tile{transform:translate(var(--dx),var(--dy))}
+.modern-svg .cl-old{opacity:0}
+.modern-svg .crack{opacity:0}
+.d.modern-svg .pybadge{transform:translate(760px,210px)}
+.m.modern-svg .pybadge{transform:translate(170px,410px)}
+@media (prefers-reduced-motion:no-preference){
+  .modern-svg .tile{animation:msplit 12s ease-in-out infinite}
+  .modern-svg .cl-old{animation:mold 12s linear infinite}
+  .modern-svg .cl-new{animation:mnew 12s linear infinite}
+  .modern-svg .crack{animation:mcrack 12s ease-in-out infinite;stroke-dasharray:1}
+  .modern-svg .svc-links{animation:mlinks 12s ease-in-out infinite}
+  .d.modern-svg .pybadge{animation:mbadged 12s ease-in-out infinite}
+  .m.modern-svg .pybadge{animation:mbadgem 12s ease-in-out infinite}
+}
+@keyframes msplit{
+  0%,22%{transform:translate(0,0)}
+  36%,92%{transform:translate(var(--dx),var(--dy))}
+  100%{transform:translate(0,0)}
+}
+@keyframes mcrack{
+  0%,8%{opacity:0;stroke-dashoffset:1}
+  14%{opacity:1;stroke-dashoffset:0}
+  24%{opacity:1;stroke-dashoffset:0}
+  34%,100%{opacity:0;stroke-dashoffset:0}
+}
+@keyframes mlinks{
+  0%,28%{opacity:0}
+  38%,92%{opacity:1}
+  100%{opacity:0}
+}
+@keyframes mold{
+  0%,50%{opacity:1}
+  58%,92%{opacity:0}
+  100%{opacity:1}
+}
+@keyframes mnew{
+  0%,50%{opacity:0}
+  58%,92%{opacity:1}
+  100%{opacity:0}
+}
+
+
+@media(max-width:800px){
+  .modern-art{padding:10px 8px 6px}
+  .modern-art .d{display:none}
+  .modern-art .m{display:block;max-width:340px;margin:0 auto}
+}
+
+.modern-svg .mono-frame{fill:none;stroke:#0d1820;stroke-width:2.5;pointer-events:none;opacity:0}
+.modern-svg .tile-bg{stroke-width:2}
+@media (prefers-reduced-motion:no-preference){
+  .modern-svg .mono-frame{animation:mframe 12s ease-in-out infinite}
+}
+@keyframes mframe{0%,20%{opacity:1}30%,100%{opacity:0}}
+
+/* badge sweeps left->right across the code (desktop) / top->bottom (mobile); each tile's lines flip old->new as it passes */
+@keyframes mbadged{
+  0%,40%{opacity:0;transform:translate(215px,210px)}
+  45%{opacity:1;transform:translate(235px,210px)}
+  74%{opacity:1;transform:translate(760px,210px)}
+  92%{opacity:1;transform:translate(760px,210px)}
+  100%{opacity:0;transform:translate(760px,210px)}
+}
+@keyframes mbadgem{
+  0%,40%{opacity:0;transform:translate(170px,8px)}
+  45%{opacity:1;transform:translate(170px,16px)}
+  74%{opacity:1;transform:translate(170px,414px)}
+  92%{opacity:1;transform:translate(170px,414px)}
+  100%{opacity:0;transform:translate(170px,414px)}
+}
+/* desktop: left column tiles flip early, right column later */
+.modern-svg .tile-bg{rx:14px}
+@media (prefers-reduced-motion:no-preference){
+  .modern-svg .tile-bg{animation:mround 12s ease-in-out infinite}
+}
+@keyframes mround{0%,24%{rx:0px}34%,92%{rx:14px}100%{rx:0px}}
+
+/* right column (desktop) / bottom row (mobile) flips a bit later, as the badge passes */
+@keyframes moldlate{0%,60%{opacity:1}68%,92%{opacity:0}100%{opacity:1}}
+@keyframes mnewlate{0%,60%{opacity:0}68%,92%{opacity:1}100%{opacity:0}}
+@media (prefers-reduced-motion:no-preference){
+  .d.modern-svg .t-tr .cl-old,.d.modern-svg .t-br .cl-old,.m.modern-svg .t-bl .cl-old,.m.modern-svg .t-br .cl-old{animation-name:moldlate}
+  .d.modern-svg .t-tr .cl-new,.d.modern-svg .t-br .cl-new,.m.modern-svg .t-bl .cl-new,.m.modern-svg .t-br .cl-new{animation-name:mnewlate}
+}
+
+.nowrap{white-space:nowrap}
