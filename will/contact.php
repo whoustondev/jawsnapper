@@ -22,7 +22,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Contact | Will Houston</title>
   <link href="https://fonts.googleapis.com/css2?family=Antonio:wght@500;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
-  <meta name="description" content="Get in touch with Will Houston, Senior Software Engineer and Team Lead at ScienceLogic.">
+  <meta name="description" content="Get in touch with Will Houston, Senior Software Engineer and Team Lead.">
   <link rel="canonical" href="https://jawsnapper.com/will/contact.php">
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="icon" href="img/favicon-32.png" type="image/png" sizes="32x32">
@@ -30,7 +30,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Will Houston">
   <meta property="og:title" content="Contact | Will Houston">
-  <meta property="og:description" content="Get in touch with Will Houston, Senior Software Engineer and Team Lead at ScienceLogic.">
+  <meta property="og:description" content="Get in touch with Will Houston, Senior Software Engineer and Team Lead.">
   <meta property="og:url" content="https://jawsnapper.com/will/contact.php">
   <meta property="og:image" content="https://jawsnapper.com/will/img/og-image.jpg">
   <meta property="og:image:width" content="1200">
@@ -38,7 +38,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
   <meta property="og:image:alt" content="Will Houston, Senior Software Engineer / Team Lead">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Contact | Will Houston">
-  <meta name="twitter:description" content="Get in touch with Will Houston, Senior Software Engineer and Team Lead at ScienceLogic.">
+  <meta name="twitter:description" content="Get in touch with Will Houston, Senior Software Engineer and Team Lead.">
   <meta name="twitter:image" content="https://jawsnapper.com/will/img/og-image.jpg">
   <link rel="stylesheet" href="site.css">
 </head>
