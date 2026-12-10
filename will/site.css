@@ -211,3 +211,93 @@ body.play .stage{display:flex;flex-direction:column;align-items:center;gap:12px;
   .project{grid-template-columns:1fr}
   .project-art{max-width:220px}
 }
+
+/* Internship chapter */
+.intern-art{padding:18px 18px 12px}
+.intern-art svg{display:block;width:100%;height:auto;overflow:visible}
+.intern-art .m{display:none}
+.intern-svg .tl{stroke:rgba(13,24,32,.16);stroke-width:3;stroke-linecap:round}
+.intern-svg .tick{stroke:rgba(13,24,32,.28);stroke-width:2;fill:#f6f2ea}
+.intern-svg .brk rect{fill:#fff;stroke:rgba(13,24,32,.14);stroke-width:1.5}
+.intern-svg .brk .ico{fill:none;stroke:rgba(13,24,32,.35);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.intern-svg .bt{font:600 15px Inter,sans-serif;fill:var(--ink)}
+.intern-svg .cap{font:700 12px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;fill:rgba(13,24,32,.55)}
+.intern-svg .mcap{font-size:11px;letter-spacing:.06em}
+.intern-svg .bracket{fill:none;stroke:rgba(13,24,32,.25);stroke-width:1.5}
+.intern-svg .pt-bg{fill:#fff;stroke:rgba(13,24,32,.14);stroke-width:1.5}
+.intern-svg .pt-fill{fill:#d8ecf2}
+.d.intern-svg .pt-fill{transform-box:fill-box;transform-origin:left center}
+.m.intern-svg .pt-fill{transform-box:fill-box;transform-origin:center top}
+.intern-svg .pt-t{font-family:Antonio,sans-serif;font-size:28px;letter-spacing:.03em;fill:var(--ink)}
+.intern-svg .pt-s{font:700 12px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;fill:rgba(13,24,32,.55)}
+.hiredlbl rect{fill:#0d1820}
+.hiredlbl text{font-family:Antonio,sans-serif;font-size:18px;letter-spacing:.06em;text-transform:uppercase;fill:#f8f2e8}
+@media (prefers-reduced-motion:no-preference){
+  .intern-svg .brk{animation:ibreak 12s ease-in-out infinite}
+  .intern-svg .b1{animation-delay:0s}
+  .intern-svg .b2{animation-delay:1.1s}
+  .intern-svg .b3{animation-delay:2.2s}
+  .intern-svg .b4{animation-delay:3.3s}
+  .intern-svg .tick{animation:itick 12s ease-in-out infinite}
+  .intern-svg .t1{animation-delay:0s}
+  .intern-svg .t2{animation-delay:1.1s}
+  .intern-svg .t3{animation-delay:2.2s}
+  .intern-svg .t4{animation-delay:3.3s}
+  .intern-svg .tpt{animation-delay:4.6s}
+  .d.intern-svg .pt-fill{animation:ptfillx 12s ease-in-out infinite}
+  .m.intern-svg .pt-fill{animation:ptfilly 12s ease-in-out infinite}
+  .intern-svg .hiredguy{transform-box:fill-box;transform-origin:50% 100%;animation:guyin 12s ease-in-out infinite}
+  .intern-svg .letter{transform-box:fill-box;transform-origin:50% 80%;animation:letterwave 12s ease-in-out infinite}
+  .intern-svg .guy .eyes{transform-box:fill-box;transform-origin:center;animation:babyblink 4.6s ease-in-out infinite}
+  .intern-svg .hiredlbl{transform-box:fill-box;transform-origin:center;animation:lblin 12s ease-in-out infinite}
+}
+/* base (un-animated) state shows the finished story: blocks lit, fill full, guy and label visible */
+.intern-svg .brk.s rect{fill:#fff4e2;stroke:#e3b15a}
+.intern-svg .brk.w rect{fill:#e7f2f8;stroke:#7fb3cc}
+.intern-svg .brk.s .ico{stroke:#c9902f}
+.intern-svg .brk.w .ico{stroke:#3f86a6}
+.intern-svg .tick{fill:#0d5c78;stroke:#0d5c78}
+@keyframes ibreak{
+  0%,4%{opacity:.55;filter:grayscale(1)}
+  9%,92%{opacity:1;filter:none}
+  100%{opacity:.55;filter:grayscale(1)}
+}
+@keyframes itick{
+  0%,4%{fill:#f6f2ea;stroke:rgba(13,24,32,.28)}
+  9%,92%{fill:#0d5c78;stroke:#0d5c78}
+  100%{fill:#f6f2ea;stroke:rgba(13,24,32,.28)}
+}
+@keyframes ptfillx{
+  0%,36%{transform:scaleX(0)}
+  50%,92%{transform:scaleX(1)}
+  100%{transform:scaleX(0)}
+}
+@keyframes ptfilly{
+  0%,36%{transform:scaleY(0)}
+  50%,92%{transform:scaleY(1)}
+  100%{transform:scaleY(0)}
+}
+@keyframes guyin{
+  0%,54%{opacity:0;transform:translateY(18px) scale(.96)}
+  62%,94%{opacity:1;transform:none}
+  100%{opacity:0;transform:translateY(18px) scale(.96)}
+}
+@keyframes letterwave{
+  0%,60%{transform:rotate(0)}
+  66%{transform:rotate(-5deg)}
+  72%{transform:rotate(4deg)}
+  78%,100%{transform:rotate(0)}
+}
+@keyframes lblin{
+  0%,64%{opacity:0;transform:translateY(8px)}
+  70%,94%{opacity:1;transform:none}
+  100%{opacity:0;transform:translateY(8px)}
+}
+@media(max-width:800px){
+  .intern-art{padding:14px 10px 8px}
+  .intern-art .d{display:none}
+  .intern-art .m{display:block;max-width:340px;margin:0 auto}
+}
+
+
+.small-line{margin-top:-4px;margin-bottom:10px;font-weight:600}
