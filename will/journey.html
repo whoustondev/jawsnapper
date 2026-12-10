@@ -42,13 +42,123 @@
         CHAPTER PATTERN (copy one <li class="chapter"> block to add a chapter):
         - .chapter-marker > span : chapter number, e.g. 01
         - .chapter-date: OPTIONAL. Only fill in a date/role that appears on the resume; otherwise delete the <p class="chapter-date"> line.
+        - .chapter-kicker: OPTIONAL small playful label above the title, e.g. "Where it started"
         - h2           : short title
+        - .chapter-sub : OPTIONAL line under the title, e.g. school and degree
         - .chapter-desc: 1-2 sentence plain description, generic, nothing proprietary
         - .tags        : tech tag row; each <li class="tag"> can hold a local icon from img/tools/ plus the name
         - .chapter-art : the animated illustration (inline SVG desktop .d and mobile .m)
+        - .college-top : OPTIONAL two-column row: text on the left, an illustration on the right (stacks on mobile)
+        - .sub-label   : OPTIONAL small label above a tag row or card group, e.g. "Coursework"
+        - .projects    : OPTIONAL grid of small .project cards (.project-art mini SVG, .project-kicker, h3, p)
+        Number the .chapter-marker spans in order (01, 02, 03...) and keep chapters in timeline order.
       -->
-      <li class="chapter">
+      <li class="chapter" id="college">
         <div class="chapter-marker" aria-hidden="true"><span>01</span></div>
+        <article class="chapter-body">
+          <p class="chapter-kicker">Where it started</p>
+          <!-- no date: the resume lists the degree but no college dates -->
+          <h2>College</h2>
+          <p class="chapter-sub">George Mason University &middot; B.S. Information Technology</p>
+          <div class="college-top">
+            <div class="college-text">
+              <p class="chapter-desc">Every developer starts somewhere. For me it was George Mason, where calculus, data structures, and a pile of programming languages turned into my first real apps. Call it the baby developer era.</p>
+              <p class="sub-label">Coursework</p>
+              <ul class="tags">
+                <li class="tag">Calculus I</li>
+                <li class="tag">Calculus II</li>
+                <li class="tag">Calculus III</li>
+                <li class="tag">Data Structures</li>
+                <li class="tag">Object-Oriented Programming</li>
+                <li class="tag">C Programming</li>
+                <li class="tag">PHP Web Development</li>
+                <li class="tag">iOS Apps with Swift</li>
+              </ul>
+            </div>
+            <div class="college-art">
+              <svg class="baby" viewBox="0 0 340 300" role="img" aria-label="A cartoon baby developer sitting at a small laptop with a blinking cursor, with a stack of building blocks beside it.">
+  <circle cx="172" cy="150" r="134" fill="#f3ebda"/>
+  <ellipse cx="176" cy="272" rx="124" ry="9" fill="rgba(13,24,32,.07)"/>
+  <!-- blocks: two on the floor, one stacked on top -->
+  <g class="blocks">
+    <g class="blk blk1"><rect x="28" y="226" width="46" height="46" rx="8" fill="#0d5c78"/><text x="51" y="256" text-anchor="middle" class="blk-t">&lt;/&gt;</text></g>
+    <g class="blk blk3"><rect x="80" y="226" width="46" height="46" rx="8" fill="#d9704f"/><text x="103" y="256" text-anchor="middle" class="blk-t">01</text></g>
+    <g class="blk blk2"><g class="blk-in"><rect x="54" y="180" width="46" height="46" rx="8" fill="#e3b15a"/><text x="77" y="210" text-anchor="middle" class="blk-t">{ }</text></g></g>
+  </g>
+  <!-- baby -->
+  <g class="kid">
+    <rect x="172" y="128" width="24" height="24" rx="8" fill="#f6d3b3"/>
+    <path d="M146 176c2-22 16-34 38-34s36 12 38 34c1 14-1 28-4 36h-68c-3-8-5-22-4-36z" fill="#0d5c78"/>
+    <path d="M174 146c5 6 15 6 20 0" fill="none" stroke="#f8f2e8" stroke-width="3" stroke-linecap="round" opacity=".85"/>
+    <path d="M150 186c-8 8-6 20 6 24" fill="none" stroke="#f6d3b3" stroke-width="13" stroke-linecap="round"/>
+    <path d="M218 186c8 8 6 20-6 24" fill="none" stroke="#f6d3b3" stroke-width="13" stroke-linecap="round"/>
+    <circle cx="150" cy="98" r="9" fill="#f6d3b3"/>
+    <circle cx="218" cy="98" r="9" fill="#f6d3b3"/>
+    <circle cx="184" cy="94" r="48" fill="#f6d3b3"/>
+    <path d="M182 48c1-9 7-13 13-11-4 3-4 7-2 11" fill="none" stroke="#8a5a3b" stroke-width="4" stroke-linecap="round"/>
+    <g class="eyes"><ellipse cx="167" cy="94" rx="4.5" ry="5" fill="#0d1820"/><ellipse cx="201" cy="94" rx="4.5" ry="5" fill="#0d1820"/><circle cx="168.5" cy="92.5" r="1.5" fill="#fff"/><circle cx="202.5" cy="92.5" r="1.5" fill="#fff"/></g>
+    <circle cx="155" cy="108" r="6" fill="#e89b8a" opacity=".55"/>
+    <circle cx="213" cy="108" r="6" fill="#e89b8a" opacity=".55"/>
+    <path d="M176 110c4 5 12 5 16 0" fill="none" stroke="#0d1820" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <!-- laptop -->
+  <g class="laptop">
+    <rect x="136" y="192" width="98" height="58" rx="7" fill="#1b2a36"/>
+    <rect x="143" y="199" width="84" height="44" rx="3" fill="#0f3d4f"/>
+    <rect x="152" y="209" width="36" height="4" rx="2" fill="#7fbfce"/>
+    <rect x="152" y="219" width="24" height="4" rx="2" fill="#7fbfce" opacity=".7"/>
+    <rect x="152" y="229" width="14" height="4" rx="2" fill="#e3b15a"/>
+    <rect class="cursor" x="170" y="227" width="4" height="8" fill="#f8f2e8"/>
+    <path d="M122 250h126l8 12H114z" fill="#c9d1d6"/>
+    <rect x="122" y="250" width="126" height="3" fill="#9aa7ae"/>
+  </g>
+</svg>
+
+            </div>
+          </div>
+          <p class="sub-label">College projects</p>
+          <div class="projects">
+            <article class="project">
+              <div class="project-art"><svg class="mini mini-dice" viewBox="0 0 220 96" aria-hidden="true">
+              <path class="mini-road" d="M8 78c40-22 70 10 110-8s60-14 94-4"/>
+              <g class="pinwrap"><g class="pin"><path d="M170 16c-11 0-19 8-19 19 0 14 19 33 19 33s19-19 19-33c0-11-8-19-19-19z" fill="#d9704f"/><circle cx="170" cy="35" r="7" fill="#f8f2e8"/></g></g>
+              <g class="die">
+                <rect x="26" y="18" width="58" height="58" rx="12" fill="#fff" stroke="#0d1820" stroke-width="2.5"/>
+                <g class="face f1"><circle cx="55" cy="47" r="5" fill="#0d1820"/></g>
+                <g class="face f2"><circle cx="42" cy="34" r="5" fill="#0d1820"/><circle cx="68" cy="60" r="5" fill="#0d1820"/></g>
+                <g class="face f3"><circle cx="42" cy="34" r="5" fill="#0d1820"/><circle cx="55" cy="47" r="5" fill="#0d1820"/><circle cx="68" cy="60" r="5" fill="#0d1820"/></g>
+                <g class="face f5"><circle cx="42" cy="34" r="5" fill="#0d1820"/><circle cx="68" cy="34" r="5" fill="#0d1820"/><circle cx="55" cy="47" r="5" fill="#0d1820"/><circle cx="42" cy="60" r="5" fill="#0d1820"/><circle cx="68" cy="60" r="5" fill="#0d1820"/></g>
+              </g>
+            </svg></div>
+              <div class="project-body">
+                <p class="project-kicker">iOS &middot; Swift</p>
+                <h3>Random restaurant picker</h3>
+                <p>Tired of deciding where to eat, I built an iOS app that used your location, pulled nearby restaurants from food APIs such as EatStreet, and picked one at random.</p>
+              </div>
+            </article>
+            <article class="project">
+              <div class="project-art"><svg class="mini mini-shelf" viewBox="0 0 220 96" aria-hidden="true">
+              <rect x="22" y="12" width="176" height="74" rx="6" fill="#fff" stroke="#0d1820" stroke-width="2.5"/>
+              <line x1="22" y1="49" x2="198" y2="49" stroke="#0d1820" stroke-width="2.5"/>
+              <g class="box b1"><rect x="34" y="24" width="30" height="24" rx="3" fill="#e3b15a"/></g>
+              <g class="box b2"><rect x="70" y="18" width="30" height="30" rx="3" fill="#0d5c78"/></g>
+              <g class="box b3"><rect x="106" y="28" width="30" height="20" rx="3" fill="#d9704f"/></g>
+              <g class="box b4"><rect x="34" y="58" width="30" height="27" rx="3" fill="#0d5c78"/></g>
+              <g class="box b5"><rect x="70" y="62" width="30" height="23" rx="3" fill="#e3b15a"/></g>
+              <g class="dialog"><rect x="128" y="52" width="70" height="34" rx="5" fill="#0d1820"/><rect x="134" y="58" width="40" height="4" rx="2" fill="#f8f2e8" opacity=".85"/><rect x="134" y="66" width="28" height="4" rx="2" fill="#f8f2e8" opacity=".55"/><rect x="170" y="74" width="22" height="8" rx="4" fill="#e3b15a"/></g>
+            </svg></div>
+              <div class="project-body">
+                <p class="project-kicker">Java &middot; Swing (JOptionPane)</p>
+                <h3>Walmart inventory system</h3>
+                <p>A college project: an inventory management app built in Java, with Swing dialogs (JOptionPane) for input and messages.</p>
+              </div>
+            </article>
+          </div>
+        </article>
+      </li>
+
+      <li class="chapter">
+        <div class="chapter-marker" aria-hidden="true"><span>02</span></div>
         <article class="chapter-body">
           <!-- no date: the resume does not tie this pipeline to a specific date -->
           <h2>Streaming data pipeline</h2>
@@ -191,7 +301,7 @@
         ADD A NEW CHAPTER HERE. Template (HTML comment, not shown to visitors):
 
       <li class="chapter">
-        <div class="chapter-marker" aria-hidden="true"><span>02</span></div>
+        <div class="chapter-marker" aria-hidden="true"><span>03</span></div>
         <article class="chapter-body">
           <p class="chapter-date">Role &middot; Mon YYYY &ndash; Mon YYYY</p>   (delete if no resume date)
           <h2>Chapter title</h2>
