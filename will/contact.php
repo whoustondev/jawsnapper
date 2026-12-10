@@ -46,7 +46,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
   <nav class="nav">
     <a class="brand" href="index.html">Will Houston</a>
     <button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
-    <div class="links"><a href="index.html">Home</a><a href="work.html">Work</a><a href="games.html">Games</a><a class="on" href="contact.php">Contact</a></div>
+    <div class="links"><a href="index.html">Home</a><a href="work.html">Work</a><a href="journey.html">Tech Journey</a><a href="games.html">Games</a><a class="on" href="contact.php">Contact</a></div>
   </nav>
   <main class="wrap">
     <section class="band" style="margin-top:28px">

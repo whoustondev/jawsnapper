@@ -136,3 +136,26 @@ body.play .stage{display:flex;flex-direction:column;align-items:center;gap:12px;
   .pipe .d{display:none}
   .pipe .m{display:block;max-width:380px;margin:0 auto}
 }
+
+/* Tech Journey timeline */
+.journey-head p{max-width:60ch}
+.timeline{list-style:none;margin:36px 0 0;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:25px;top:10px;bottom:10px;width:2px;background:linear-gradient(180deg,var(--gold),var(--ocean));opacity:.55}
+.chapter{position:relative;display:grid;grid-template-columns:52px 1fr;gap:22px;padding-bottom:44px}
+.chapter:last-child{padding-bottom:8px}
+.chapter-marker{position:relative;z-index:1;width:52px;height:52px;border-radius:50%;background:var(--ink);color:#f8f2e8;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 6px #f6f2ea}
+.chapter-marker span{font-family:Antonio,sans-serif;font-size:1.25rem;letter-spacing:.04em}
+.chapter-body{min-width:0}
+.chapter-date{margin:0 0 4px;color:var(--ocean);font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.chapter-body h2{font-size:clamp(1.6rem,3.2vw,2.4rem);margin:4px 0 8px}
+.chapter-desc{margin:0 0 14px;max-width:70ch}
+.tags{list-style:none;margin:0 0 18px;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.tag{display:inline-flex;align-items:center;gap:6px;padding:5px 12px 5px 9px;border-radius:999px;background:#fff;border:1px solid rgba(13,24,32,.1);font-size:.82rem;font-weight:600;color:var(--ink)}
+.tag img{width:16px;height:16px}
+.chapter-art .pipe{background:rgba(255,255,255,.72)}
+@media(max-width:800px){
+  .timeline::before{left:17px}
+  .chapter{grid-template-columns:36px 1fr;gap:12px;padding-bottom:32px}
+  .chapter-marker{width:36px;height:36px;box-shadow:0 0 0 4px #f6f2ea}
+  .chapter-marker span{font-size:1rem}
+}
