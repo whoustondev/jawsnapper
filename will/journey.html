@@ -23,7 +23,7 @@
   <meta name="twitter:title" content="Work | Will Houston">
   <meta name="twitter:description" content="The systems Will Houston built over the years, simplified: a streaming data pipeline from change capture to ClickHouse, with OpenTelemetry tracing. No proprietary details, just the shapes.">
   <meta name="twitter:image" content="https://jawsnapper.com/will/img/og-image.jpg">
-  <link rel="stylesheet" href="site.css?v=20261210e">
+  <link rel="stylesheet" href="site.css?v=20261210f">
 </head>
 <body>
   <nav class="nav">
@@ -520,12 +520,94 @@
         </article>
       </li>
 
-      <li class="chapter">
+      <li class="chapter" id="platform-team">
         <div class="chapter-marker" aria-hidden="true"><span>07</span></div>
         <article class="chapter-body">
-          <!-- no date: the resume does not tie this pipeline to a specific date -->
-          <h2>Streaming data pipeline</h2>
-          <p class="chapter-desc">Change data and device metrics are captured, streamed, transformed, and loaded into an analytics store that feeds dashboards and alerts. An OpenTelemetry tracing layer runs alongside every hop.</p>
+          <p class="chapter-kicker">A core platform team</p>
+          <h2>Leading a platform team</h2>
+          <p class="chapter-desc">I became team lead of a core platform team. We owned eventing, runbook actions, post-processing, webhooks and synthetic transaction monitoring, and I designed and implemented the synthetic transaction monitoring solution.</p>
+          <ul class="tags">
+            <li class="tag">Eventing</li>
+            <li class="tag">Runbook actions</li>
+            <li class="tag">Post-processing</li>
+            <li class="tag">Webhooks</li>
+            <li class="tag">Synthetic transaction monitoring</li>
+            <li class="tag">Team leadership</li>
+          </ul>
+          <div class="chapter-art pt-art">
+<svg class="d pt-svg" viewBox="0 0 1000 440" role="img" aria-label="An event flows into an eventing hub and fans out to runbook action, post-processing and webhook lanes. Separately, a synthetic robot user walks a login, click, checkout path. Login and click get green checkmarks, the checkout step turns red, and an alert fires.">
+<g class="pt-wires">
+<path d="M300 220.0 C350 220.0 350 78.0 400 78.0"/>
+<path d="M300 220.0 C350 220.0 350 220.0 400 220.0"/>
+<path d="M300 220.0 C350 220.0 350 362.0 400 362.0"/>
+<line x1="72" y1="220.0" x2="150" y2="220.0"/>
+</g>
+<g class="pt-evsrc"><circle cx="50" cy="220.0" r="26"/><path class="pt-bolt" transform="translate(50 220.0) scale(1.1)" d="M2 -14 L-8 2 L-1 2 L-3 14 L8 -3 L1 -3 Z"/></g>
+<text class="pt-cap" x="50" y="272.0" text-anchor="middle">Event</text>
+<g class="pt-hub"><rect x="150" y="170" width="150" height="100" rx="16"/><text x="225.0" y="229.0" text-anchor="middle" style="font-size:26px">Eventing</text></g>
+<g class="pt-lane pt-lane1"><rect x="400" y="40" width="200" height="76" rx="14"/><text class="pt-lt" x="500.0" y="85.2" text-anchor="middle" style="font-size:20px">Runbook action</text></g>
+<g class="pt-lane pt-lane2"><rect x="400" y="182" width="200" height="76" rx="14"/><text class="pt-lt" x="500.0" y="227.2" text-anchor="middle" style="font-size:20px">Post-processing</text></g>
+<g class="pt-lane pt-lane3"><rect x="400" y="324" width="200" height="76" rx="14"/><text class="pt-lt" x="500.0" y="369.2" text-anchor="middle" style="font-size:20px">Webhook</text></g>
+<circle class="pt-pk pt-pk0" cx="50" cy="220.0" r="8"/>
+<circle class="pt-pk pt-pk1" cx="300" cy="220.0" r="8" style="--dx:100px;--dy:-142.0px"/>
+<circle class="pt-pk pt-pk2" cx="300" cy="220.0" r="8" style="--dx:100px;--dy:0.0px"/>
+<circle class="pt-pk pt-pk3" cx="300" cy="220.0" r="8" style="--dx:100px;--dy:142.0px"/>
+<rect class="pt-panel" x="680" y="24" width="300" height="392" rx="20"/>
+<g class="pt-robot" transform="translate(732 88) scale(1)"><line class="pt-rline" x1="0" y1="-26" x2="0" y2="-36"/><circle class="pt-rdot" cx="0" cy="-39" r="4"/><rect class="pt-rhead" x="-24" y="-26" width="48" height="38" rx="11"/><circle class="pt-reye" cx="-9" cy="-8" r="4.5"/><circle class="pt-reye" cx="9" cy="-8" r="4.5"/><rect class="pt-rmouth" x="-9" y="2" width="18" height="3.5" rx="1.75"/><rect class="pt-rbody" x="-18" y="15" width="36" height="16" rx="7"/></g>
+<text class="pt-ptitle" x="780" y="84" style="font-size:22px">Synthetic user</text>
+<text class="pt-psub" x="780" y="106">checks the flow on a schedule</text>
+<line class="pt-path" x1="734" y1="160" x2="734" y2="312"/>
+<g class="pt-step pt-step1"><circle class="pt-node" cx="734" cy="160" r="24"/><path class="pt-ok" d="M723.9 160.5 L731.6 168.6 L745.0 151.8"/><path class="pt-bad" d="M725.4 151.4 L742.6 168.6 M742.6 151.4 L725.4 168.6"/></g>
+<text class="pt-sl" x="776" y="168" text-anchor="start" style="font-size:22px">Login</text>
+<g class="pt-step pt-step2"><circle class="pt-node" cx="734" cy="236" r="24"/><path class="pt-ok" d="M723.9 236.5 L731.6 244.6 L745.0 227.8"/><path class="pt-bad" d="M725.4 227.4 L742.6 244.6 M742.6 227.4 L725.4 244.6"/></g>
+<text class="pt-sl" x="776" y="244" text-anchor="start" style="font-size:22px">Click</text>
+<g class="pt-step pt-step3"><circle class="pt-node" cx="734" cy="312" r="24"/><path class="pt-ok" d="M723.9 312.5 L731.6 320.6 L745.0 303.8"/><path class="pt-bad" d="M725.4 303.4 L742.6 320.6 M742.6 303.4 L725.4 320.6"/></g>
+<text class="pt-sl" x="776" y="320" text-anchor="start" style="font-size:22px">Checkout</text>
+<g class="pt-alert"><rect x="776" y="346" width="112" height="36" rx="18.0"/><path class="pt-bell" transform="translate(794.0 364.0) scale(0.900)" d="M0 -11 C-8 -11 -10 -4 -10 2 L-13 8 L13 8 L10 2 C10 -4 8 -11 0 -11 Z M-3.5 10 Q0 15 3.5 10 Z"/><text x="846.0" y="369.4" text-anchor="middle" style="font-size:15px">Alert</text></g>
+<g class="pt-walkerwrap"><g class="pt-walker"><circle r="11"/><circle class="pt-we" cx="-3.5" cy="-2" r="1.8"/><circle class="pt-we" cx="3.5" cy="-2" r="1.8"/></g></g>
+</svg>
+<svg class="m pt-svg" viewBox="0 0 340 760" role="img" aria-label="An event flows into an eventing hub and fans out to runbook action, post-processing and webhook lanes. Separately, a synthetic robot user walks a login, click, checkout path. Login and click get green checkmarks, the checkout step turns red, and an alert fires.">
+<g class="pt-wires">
+<line x1="170" y1="56" x2="170" y2="92"/>
+<path d="M170 172 C170 202 60.0 200 60.0 232"/>
+<path d="M170 172 C170 202 170.0 200 170.0 232"/>
+<path d="M170 172 C170 202 280.0 200 280.0 232"/>
+</g>
+<g class="pt-evsrc"><circle cx="170" cy="30" r="24"/><path class="pt-bolt" transform="translate(170 30) scale(1.0)" d="M2 -14 L-8 2 L-1 2 L-3 14 L8 -3 L1 -3 Z"/></g>
+<text class="pt-cap" x="226" y="36">Event</text>
+<g class="pt-hub"><rect x="95" y="92" width="150" height="80" rx="14"/><text x="170" y="142" text-anchor="middle" style="font-size:24px">Eventing</text></g>
+<g class="pt-lane pt-lane1"><rect x="12" y="232" width="96" height="64" rx="14"/><text class="pt-lt" x="60.0" y="260.4" text-anchor="middle" style="font-size:15px">Runbook</text><text class="pt-lt" x="60.0" y="278.4" text-anchor="middle" style="font-size:15px">action</text></g>
+<g class="pt-lane pt-lane2"><rect x="122" y="232" width="96" height="64" rx="14"/><text class="pt-lt" x="170.0" y="260.4" text-anchor="middle" style="font-size:15px">Post-</text><text class="pt-lt" x="170.0" y="278.4" text-anchor="middle" style="font-size:15px">processing</text></g>
+<g class="pt-lane pt-lane3"><rect x="232" y="232" width="96" height="64" rx="14"/><text class="pt-lt" x="280.0" y="269.4" text-anchor="middle" style="font-size:15px">Webhook</text></g>
+<circle class="pt-pk pt-pk0" cx="170" cy="30" r="7"/>
+<circle class="pt-pk pt-pk1" cx="170" cy="172" r="7" style="--dx:-110.0px;--dy:60px"/>
+<circle class="pt-pk pt-pk2" cx="170" cy="172" r="7" style="--dx:0.0px;--dy:60px"/>
+<circle class="pt-pk pt-pk3" cx="170" cy="172" r="7" style="--dx:110.0px;--dy:60px"/>
+<rect class="pt-panel" x="10" y="350" width="320" height="390" rx="18"/>
+<g class="pt-robot" transform="translate(58 414) scale(0.9)"><line class="pt-rline" x1="0" y1="-26" x2="0" y2="-36"/><circle class="pt-rdot" cx="0" cy="-39" r="4"/><rect class="pt-rhead" x="-24" y="-26" width="48" height="38" rx="11"/><circle class="pt-reye" cx="-9" cy="-8" r="4.5"/><circle class="pt-reye" cx="9" cy="-8" r="4.5"/><rect class="pt-rmouth" x="-9" y="2" width="18" height="3.5" rx="1.75"/><rect class="pt-rbody" x="-18" y="15" width="36" height="16" rx="7"/></g>
+<text class="pt-ptitle" x="102" y="408" style="font-size:20px">Synthetic user</text>
+<text class="pt-psub" x="102" y="428" style="font-size:11px">checks the flow on a schedule</text>
+<line class="pt-path" x1="64" y1="500" x2="64" y2="644"/>
+<g class="pt-step pt-step1"><circle class="pt-node" cx="64" cy="500" r="22"/><path class="pt-ok" d="M54.8 500.4 L61.8 507.9 L74.1 492.5"/><path class="pt-bad" d="M56.1 492.1 L71.9 507.9 M71.9 492.1 L56.1 507.9"/></g>
+<text class="pt-sl" x="102" y="507" text-anchor="start" style="font-size:20px">Login</text>
+<g class="pt-step pt-step2"><circle class="pt-node" cx="64" cy="572" r="22"/><path class="pt-ok" d="M54.8 572.4 L61.8 579.9 L74.1 564.5"/><path class="pt-bad" d="M56.1 564.1 L71.9 579.9 M71.9 564.1 L56.1 579.9"/></g>
+<text class="pt-sl" x="102" y="579" text-anchor="start" style="font-size:20px">Click</text>
+<g class="pt-step pt-step3"><circle class="pt-node" cx="64" cy="644" r="22"/><path class="pt-ok" d="M54.8 644.4 L61.8 651.9 L74.1 636.5"/><path class="pt-bad" d="M56.1 636.1 L71.9 651.9 M71.9 636.1 L56.1 651.9"/></g>
+<text class="pt-sl" x="102" y="651" text-anchor="start" style="font-size:20px">Checkout</text>
+<g class="pt-alert"><rect x="102" y="676" width="112" height="36" rx="18.0"/><path class="pt-bell" transform="translate(120.0 694.0) scale(0.900)" d="M0 -11 C-8 -11 -10 -4 -10 2 L-13 8 L13 8 L10 2 C10 -4 8 -11 0 -11 Z M-3.5 10 Q0 15 3.5 10 Z"/><text x="172.0" y="699.4" text-anchor="middle" style="font-size:15px">Alert</text></g>
+<g class="pt-walkerwrap"><g class="pt-walker"><circle r="10"/><circle class="pt-we" cx="-3" cy="-2" r="1.7"/><circle class="pt-we" cx="3" cy="-2" r="1.7"/></g></g>
+</svg>
+          </div>
+        </article>
+      </li>
+
+      <li class="chapter" id="metadata-exporter">
+        <div class="chapter-marker" aria-hidden="true"><span>08</span></div>
+        <article class="chapter-body">
+          <p class="chapter-kicker">Moved to a new pod</p>
+          <h2>Optimizing the metadata exporter</h2>
+          <p class="chapter-desc">After that I was moved to a pod that owned a metadata exporter. That&rsquo;s where I did the performance optimizations, handled a bunch of outages for customers, and we got increased throughput and reduced processing time. It&rsquo;s also where we did the whole Debezium project.</p>
+          <p class="chapter-desc">Here&rsquo;s the shape of it: change data and device metrics are captured, streamed, transformed, and loaded into an analytics store that feeds dashboards and alerts, with an OpenTelemetry tracing layer alongside every hop.</p>
           <ul class="tags">
             <li class="tag"><img src="img/tools/debezium.svg" alt="" width="16" height="16">Debezium</li>
             <li class="tag"><img src="img/tools/apachekafka.svg" alt="" width="16" height="16">Kafka</li>
@@ -533,6 +615,8 @@
             <li class="tag"><img src="img/tools/go.svg" alt="" width="16" height="16">Go</li>
             <li class="tag"><img src="img/tools/clickhouse.svg" alt="" width="16" height="16">ClickHouse</li>
             <li class="tag"><img src="img/tools/opentelemetry.svg" alt="" width="16" height="16">OpenTelemetry</li>
+            <li class="tag">Performance optimization</li>
+            <li class="tag">Customer outage response</li>
           </ul>
           <div class="chapter-art flow">
       <div class="pipe">
@@ -664,7 +748,7 @@
         ADD A NEW CHAPTER HERE. Template (HTML comment, not shown to visitors):
 
       <li class="chapter">
-        <div class="chapter-marker" aria-hidden="true"><span>08</span></div>
+        <div class="chapter-marker" aria-hidden="true"><span>09</span></div>
         <article class="chapter-body">
           <p class="chapter-date">Role &middot; Mon YYYY &ndash; Mon YYYY</p>   (delete if no resume date)
           <h2>Chapter title</h2>
@@ -684,6 +768,6 @@
     <span>Will Houston · Senior Software Engineer / Team Lead · Lakeland, Florida</span>
     <div class="social"><a href="https://github.com/whoustondev" rel="me noopener" target="_blank"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="currentColor"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.7 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></svg><span>GitHub</span></a><a href="https://www.linkedin.com/in/houstonwilliam" rel="me noopener" target="_blank"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="currentColor"><path d="M20.4 20.4h-3.5v-5.6c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9v5.7H9.4V9h3.4v1.6a3.7 3.7 0 0 1 3.3-1.8c3.6 0 4.3 2.4 4.3 5.4v6.2zM5.3 7.4a2 2 0 1 1 0-4.1 2 2 0 0 1 0 4.1zM7.1 20.4H3.6V9h3.5v11.4zM22.2 0H1.8C.8 0 0 .8 0 1.7v20.5c0 1 .8 1.8 1.8 1.8h20.4c1 0 1.8-.8 1.8-1.8V1.7c0-.9-.8-1.7-1.8-1.7z"/></svg><span>LinkedIn</span></a></div>
   </footer>
-  <script src="nav.js?v=20261210e"></script>
+  <script src="nav.js?v=20261210f"></script>
 </body>
 </html>
