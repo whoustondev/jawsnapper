@@ -301,3 +301,13 @@ body.play .stage{display:flex;flex-direction:column;align-items:center;gap:12px;
 
 
 .small-line{margin-top:-4px;margin-bottom:10px;font-weight:600}
+
+/* Tags fix: give the College text column (with the coursework tags) more room beside the baby */
+@media(min-width:801px){
+  .college-top{grid-template-columns:minmax(0,1fr) 220px}
+}
+/* College project cards: stay stacked until there is room for two side-by-side cards
+   whose inner image+text layout doesn't squeeze the titles into one word per line */
+@media (min-width:801px) and (max-width:1099px){
+  .projects{grid-template-columns:1fr}
+}
