@@ -23,7 +23,7 @@
   <meta name="twitter:title" content="Work | Will Houston">
   <meta name="twitter:description" content="The systems Will Houston built over the years, simplified: a streaming data pipeline from change capture to ClickHouse, with OpenTelemetry tracing. No proprietary details, just the shapes.">
   <meta name="twitter:image" content="https://jawsnapper.com/will/img/og-image.jpg">
-  <link rel="stylesheet" href="site.css?v=20261210g">
+  <link rel="stylesheet" href="site.css?v=20261210h">
 </head>
 <body>
   <nav class="nav">
@@ -672,18 +672,19 @@
         <article class="chapter-body">
           <p class="chapter-kicker">The Debezium project</p>
           <h2>We built a better one</h2>
-          <p class="chapter-desc">We built a better one: a streaming pipeline that replaced the select-and-POST approach, and that&rsquo;s where we did the whole Debezium project. Change data and device metrics are captured, streamed, transformed, and loaded into an analytics store that feeds dashboards and alerts, with an OpenTelemetry tracing layer alongside every hop.</p>
+          <p class="chapter-desc">We built a better one: a streaming pipeline that replaced the select-and-POST approach, and that&rsquo;s where we did the whole Debezium project. Change data and device metrics are captured, streamed, transformed, and loaded into an analytics store that feeds dashboards and alerts, with Prometheus tracking every hop and Grafana dashboards on top.</p>
           <ul class="tags">
             <li class="tag"><img src="img/tools/debezium.svg" alt="" width="16" height="16">Debezium</li>
             <li class="tag"><img src="img/tools/apachekafka.svg" alt="" width="16" height="16">Kafka</li>
             <li class="tag"><img src="img/tools/nats.svg" alt="" width="16" height="16">NATS</li>
             <li class="tag"><img src="img/tools/go.svg" alt="" width="16" height="16">Go</li>
             <li class="tag"><img src="img/tools/clickhouse.svg" alt="" width="16" height="16">ClickHouse</li>
-            <li class="tag"><img src="img/tools/opentelemetry.svg" alt="" width="16" height="16">OpenTelemetry</li>
+            <li class="tag"><img src="img/tools/prometheus.svg" alt="" width="16" height="16">Prometheus</li>
+            <li class="tag"><img src="img/tools/grafana.svg" alt="" width="16" height="16">Grafana</li>
           </ul>
           <div class="chapter-art flow">
       <div class="pipe">
-<svg class="d" viewBox="0 0 1000 272" role="img" aria-label="Data flow diagram: network devices and databases feed Debezium change data capture, then Kafka and NATS, then a Go service that transforms and loads into ClickHouse, then dashboards and alerts. An OpenTelemetry tracing layer runs underneath every step. About 400K+ datapoints per minute move through the stream.">
+<svg class="d" viewBox="0 0 1000 272" role="img" aria-label="Data flow diagram: network devices and databases feed Debezium change data capture, then Kafka and NATS, then a Go service that transforms and loads into ClickHouse, then dashboards and alerts. Prometheus tracks every hop and Grafana dashboards sit on top. About 400K+ datapoints per minute move through the stream.">
 <title>How the data moves</title>
 <line class="lane" x1="20" y1="107" x2="980" y2="107"/>
 <path class="chev" d="M160 101L168 107L160 113"/>
@@ -742,10 +743,11 @@
 <circle class="tmark" style="animation-delay:1.65s" cx="584" cy="214" r="5"/>
 <circle class="tmark" style="animation-delay:2.20s" cx="752" cy="214" r="5"/>
 <circle class="tmark" style="animation-delay:2.75s" cx="920" cy="214" r="5"/>
-<image href="img/tools/opentelemetry.svg" x="20" y="234" width="24" height="24"/>
-<text class="pn-o" x="52" y="251">OpenTelemetry traces follow every hop</text>
+<image href="img/tools/prometheus.svg" x="20" y="234" width="24" height="24"/>
+<image href="img/tools/grafana.svg" x="48" y="234" width="24" height="24"/>
+<text class="pn-o" x="80" y="251">Prometheus tracks every hop &middot; Grafana dashboards</text>
 </svg>
-<svg class="m" viewBox="0 0 340 680" role="img" aria-label="Data flow diagram, top to bottom: network devices and databases, Debezium change data capture, Kafka and NATS, a Go service that transforms and loads, ClickHouse, then dashboards and alerts. An OpenTelemetry tracing layer runs alongside every step. About 400K+ datapoints per minute move through the stream.">
+<svg class="m" viewBox="0 0 340 694" role="img" aria-label="Data flow diagram, top to bottom: network devices and databases, Debezium change data capture, Kafka and NATS, a Go service that transforms and loads, ClickHouse, then dashboards and alerts. Prometheus tracks every hop and Grafana dashboards sit on top. About 400K+ datapoints per minute move through the stream.">
 <title>How the data moves</title>
 <line class="lane" x1="135" y1="10" x2="135" y2="624"/>
 <path class="chev" d="M129 88L135 96L141 88"/>
@@ -799,8 +801,9 @@
 <circle class="tmark" style="animation-delay:2.20s" cx="300" cy="482" r="5"/>
 <circle class="tmark" style="animation-delay:2.75s" cx="300" cy="592" r="5"/>
 <g class="pill"><rect x="45" y="414" width="180" height="26" rx="13"/><text x="135" y="432" text-anchor="middle"><tspan class="gold">400K+</tspan> datapoints / min</text></g>
-<image href="img/tools/opentelemetry.svg" x="20" y="636" width="24" height="24"/>
-<text class="pn-o" x="52" y="654">OpenTelemetry traces follow every hop</text>
+<image href="img/tools/prometheus.svg" x="20" y="643" width="24" height="24"/>
+<image href="img/tools/grafana.svg" x="48" y="643" width="24" height="24"/>
+<text class="pn-o" x="80" y="654"><tspan x="80" dy="0">Prometheus tracks every hop</tspan><tspan x="80" dy="18">Grafana dashboards on top</tspan></text>
 </svg>
       </div>
           </div>
@@ -831,6 +834,6 @@
     <span>Will Houston · Senior Software Engineer / Team Lead · Lakeland, Florida</span>
     <div class="social"><a href="https://github.com/whoustondev" rel="me noopener" target="_blank"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="currentColor"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.7 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></svg><span>GitHub</span></a><a href="https://www.linkedin.com/in/houstonwilliam" rel="me noopener" target="_blank"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="currentColor"><path d="M20.4 20.4h-3.5v-5.6c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9v5.7H9.4V9h3.4v1.6a3.7 3.7 0 0 1 3.3-1.8c3.6 0 4.3 2.4 4.3 5.4v6.2zM5.3 7.4a2 2 0 1 1 0-4.1 2 2 0 0 1 0 4.1zM7.1 20.4H3.6V9h3.5v11.4zM22.2 0H1.8C.8 0 0 .8 0 1.7v20.5c0 1 .8 1.8 1.8 1.8h20.4c1 0 1.8-.8 1.8-1.8V1.7c0-.9-.8-1.7-1.8-1.7z"/></svg><span>LinkedIn</span></a></div>
   </footer>
-  <script src="nav.js?v=20261210g"></script>
+  <script src="nav.js?v=20261210h"></script>
 </body>
 </html>
