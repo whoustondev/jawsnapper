@@ -2,7 +2,7 @@
 # (Apache sends 304 if unchanged), so a new deploy shows up right away.
 # Images and icons can be cached for a week.
 <IfModule mod_headers.c>
-  <FilesMatch "\.(html?|php|css|js)$">
+  <FilesMatch "\.(html?|php|css|js|pdf)$">
     Header set Cache-Control "no-cache"
   </FilesMatch>
   <FilesMatch "\.(jpe?g|png|gif|webp|svg|ico)$">
