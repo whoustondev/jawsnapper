@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>My Tech Journey | Will Houston</title>
   <link href="https://fonts.googleapis.com/css2?family=Antonio:wght@500;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
-  <meta name="description" content="The systems Will Houston built over the years, simplified: a streaming data pipeline from change capture to ClickHouse, with OpenTelemetry tracing. No proprietary details, just the shapes.">
+  <meta name="description" content="The systems Will Houston built over the years, simplified: a streaming data pipeline from change capture to ClickHouse, with Prometheus and Grafana watching every hop. No proprietary details, just the shapes.">
   <link rel="canonical" href="https://jawsnapper.com/will/journey.html">
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="icon" href="img/favicon-32.png" type="image/png" sizes="32x32">
@@ -13,7 +13,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Will Houston">
   <meta property="og:title" content="Work | Will Houston">
-  <meta property="og:description" content="The systems Will Houston built over the years, simplified: a streaming data pipeline from change capture to ClickHouse, with OpenTelemetry tracing. No proprietary details, just the shapes.">
+  <meta property="og:description" content="The systems Will Houston built over the years, simplified: a streaming data pipeline from change capture to ClickHouse, with Prometheus and Grafana watching every hop. No proprietary details, just the shapes.">
   <meta property="og:url" content="https://jawsnapper.com/will/journey.html">
   <meta property="og:image" content="https://jawsnapper.com/will/img/og-image.jpg">
   <meta property="og:image:width" content="1200">
@@ -21,9 +21,9 @@
   <meta property="og:image:alt" content="Will Houston, Senior Software Engineer / Team Lead">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Work | Will Houston">
-  <meta name="twitter:description" content="The systems Will Houston built over the years, simplified: a streaming data pipeline from change capture to ClickHouse, with OpenTelemetry tracing. No proprietary details, just the shapes.">
+  <meta name="twitter:description" content="The systems Will Houston built over the years, simplified: a streaming data pipeline from change capture to ClickHouse, with Prometheus and Grafana watching every hop. No proprietary details, just the shapes.">
   <meta name="twitter:image" content="https://jawsnapper.com/will/img/og-image.jpg">
-  <link rel="stylesheet" href="site.css?v=20261210h">
+  <link rel="stylesheet" href="site.css?v=20261211a">
 </head>
 <body>
   <nav class="nav">
@@ -162,7 +162,7 @@
         <article class="chapter-body">
           <!-- no date range on the resume for the internship; the 2018 in the illustration label is the year he was hired full time -->
           <p class="chapter-kicker">Between semesters</p>
-          <h2>Internship: from intern to engineer</h2>
+          <h2>Internship: from semesters to shipping</h2>
           <p class="chapter-desc">While I was in college I interned during summers and winter breaks, then part-time from January through June 2018. After that I was hired full time.</p>
           <p class="sub-label">Responsibilities</p>
           <p class="chapter-desc small-line">Shipping real code between semesters.</p>
@@ -684,7 +684,7 @@
           </ul>
           <div class="chapter-art flow">
       <div class="pipe">
-<svg class="d" viewBox="0 0 1000 272" role="img" aria-label="Data flow diagram: network devices and databases feed Debezium change data capture, then Kafka and NATS, then a Go service that transforms and loads into ClickHouse, then dashboards and alerts. Prometheus tracks every hop and Grafana dashboards sit on top. About 400K+ datapoints per minute move through the stream.">
+<svg class="d" viewBox="0 36 1000 236" role="img" aria-label="Data flow diagram: network devices and databases feed Debezium change data capture, then Kafka and NATS, then a Go service that transforms and loads into ClickHouse, then dashboards and alerts. Prometheus tracks every hop and Grafana dashboards sit on top.">
 <title>How the data moves</title>
 <line class="lane" x1="20" y1="107" x2="980" y2="107"/>
 <path class="chev" d="M160 101L168 107L160 113"/>
@@ -692,8 +692,6 @@
 <path class="chev" d="M496 101L504 107L496 113"/>
 <path class="chev" d="M664 101L672 107L664 113"/>
 <path class="chev" d="M832 101L840 107L832 113"/>
-<path class="bracket" d="M356 47V41H812V47"/>
-<g class="pill"><rect x="454" y="2" width="260" height="30" rx="15"/><text x="584" y="23" text-anchor="middle"><tspan class="gold">400K+</tspan> datapoints / min</text></g>
 <line class="otel" x1="20" y1="214" x2="980" y2="214"/>
 <line class="stub" x1="80" y1="162" x2="80" y2="214"/>
 <line class="stub" x1="248" y1="162" x2="248" y2="214"/>
@@ -747,7 +745,7 @@
 <image href="img/tools/grafana.svg" x="48" y="234" width="24" height="24"/>
 <text class="pn-o" x="80" y="251">Prometheus tracks every hop &middot; Grafana dashboards</text>
 </svg>
-<svg class="m" viewBox="0 0 340 694" role="img" aria-label="Data flow diagram, top to bottom: network devices and databases, Debezium change data capture, Kafka and NATS, a Go service that transforms and loads, ClickHouse, then dashboards and alerts. Prometheus tracks every hop and Grafana dashboards sit on top. About 400K+ datapoints per minute move through the stream.">
+<svg class="m" viewBox="0 0 340 694" role="img" aria-label="Data flow diagram, top to bottom: network devices and databases, Debezium change data capture, Kafka and NATS, a Go service that transforms and loads, ClickHouse, then dashboards and alerts. Prometheus tracks every hop and Grafana dashboards sit on top.">
 <title>How the data moves</title>
 <line class="lane" x1="135" y1="10" x2="135" y2="624"/>
 <path class="chev" d="M129 88L135 96L141 88"/>
@@ -755,7 +753,6 @@
 <path class="chev" d="M129 308L135 316L141 308"/>
 <path class="chev" d="M129 418L135 426L141 418"/>
 <path class="chev" d="M129 528L135 536L141 528"/>
-<path class="bracket" d="M14 230H8V514H14"/>
 <line class="otel" x1="300" y1="10" x2="300" y2="624"/>
 <line class="stub" x1="250" y1="42" x2="300" y2="42"/>
 <line class="stub" x1="250" y1="152" x2="300" y2="152"/>
@@ -800,7 +797,6 @@
 <circle class="tmark" style="animation-delay:1.65s" cx="300" cy="372" r="5"/>
 <circle class="tmark" style="animation-delay:2.20s" cx="300" cy="482" r="5"/>
 <circle class="tmark" style="animation-delay:2.75s" cx="300" cy="592" r="5"/>
-<g class="pill"><rect x="45" y="414" width="180" height="26" rx="13"/><text x="135" y="432" text-anchor="middle"><tspan class="gold">400K+</tspan> datapoints / min</text></g>
 <image href="img/tools/prometheus.svg" x="20" y="643" width="24" height="24"/>
 <image href="img/tools/grafana.svg" x="48" y="643" width="24" height="24"/>
 <text class="pn-o" x="80" y="654"><tspan x="80" dy="0">Prometheus tracks every hop</tspan><tspan x="80" dy="18">Grafana dashboards on top</tspan></text>
@@ -810,11 +806,132 @@
         </article>
       </li>
 
+      <li class="chapter" id="ai-engineering">
+        <div class="chapter-marker" aria-hidden="true"><span>10</span></div>
+        <article class="chapter-body">
+          <p class="chapter-kicker">Post-grad certificate</p>
+          <p class="chapter-date">Aug 2024 &ndash; Jul 2025</p>
+          <h2>Going deeper into AI engineering</h2>
+          <p class="chapter-desc">From August 2024 to July 2025 I worked through a post-graduate certificate in AI Engineering from Simplilearn, in collaboration with IBM. The coursework covered neural networks, perceptrons and step functions, and language models, including LLMs and LLaMA. The animation walks that path, from a single perceptron up to a language model.</p>
+          <ul class="tags">
+            <li class="tag">Neural networks</li>
+            <li class="tag">Perceptrons &amp; step functions</li>
+            <li class="tag">LLMs</li>
+            <li class="tag">LLaMA</li>
+            <li class="tag">TensorFlow / Keras</li>
+            <li class="tag">NLP</li>
+            <li class="tag"><img src="img/tools/python.svg" alt="" width="16" height="16">Python</li>
+          </ul>
+          <div class="chapter-art ai-art">
+<svg class="d ai-svg" viewBox="0 0 1000 340" role="img" aria-label="Animated diagram in three steps. A perceptron weighs its inputs, adds them up and passes the total through a step function. A neural network stacks layers of those units. A language model reads a stream of tokens and produces the next token.">
+<title>From a perceptron to a language model</title>
+<rect class="ai-card" x="10" y="10" width="290" height="320" rx="22"/>
+<rect class="ai-card" x="320" y="10" width="280" height="320" rx="22"/>
+<rect class="ai-card" x="620" y="10" width="370" height="320" rx="22"/>
+<text class="ai-title" x="155" y="46" text-anchor="middle">Perceptron</text>
+<text class="ai-title" x="460" y="46" text-anchor="middle">Neural network</text>
+<text class="ai-title" x="805" y="46" text-anchor="middle">Language model</text>
+<text class="ai-cap" x="155" y="306" text-anchor="middle">Weighted sum, then a step function</text>
+<text class="ai-cap" x="460" y="306" text-anchor="middle">Layers of perceptrons</text>
+<text class="ai-cap" x="805" y="306" text-anchor="middle">Tokens in, next token out</text>
+<path class="ai-chev" d="M306 163L314 170L306 177"/>
+<path class="ai-chev" d="M606 163L614 170L606 177"/>
+<line class="ai-w" style="stroke-width:1.5px" x1="50" y1="110" x2="140" y2="170"/>
+<line class="ai-w" style="stroke-width:4px" x1="50" y1="170" x2="140" y2="170"/>
+<line class="ai-w" style="stroke-width:2.5px" x1="50" y1="230" x2="140" y2="170"/>
+<line class="ai-w" x1="168" y1="170" x2="190" y2="170"/>
+<line class="ai-w" x1="254" y1="170" x2="267" y2="170"/>
+<circle class="ai-in" cx="50" cy="110" r="13"/>
+<circle class="ai-in" cx="50" cy="170" r="13"/>
+<circle class="ai-in" cx="50" cy="230" r="13"/>
+<circle class="ai-sum" cx="140" cy="170" r="28"/><text class="ai-sigma" x="140" y="179" text-anchor="middle">&#931;</text>
+<rect class="ai-stepbox" x="190" y="140" width="64" height="60" rx="12"/>
+<path class="ai-step" pathLength="100" d="M200 186H222V154H244"/>
+<circle class="ai-out" cx="278" cy="170" r="11"/>
+<circle class="ai-sig" cx="50" cy="110" r="5" style="--dx:90px;--dy:60px"/>
+<circle class="ai-sig" cx="50" cy="170" r="5" style="--dx:90px;--dy:0px"/>
+<circle class="ai-sig" cx="50" cy="230" r="5" style="--dx:90px;--dy:-60px"/>
+<line class="ai-edge" x1="352" y1="130" x2="422" y2="110"/><line class="ai-edge" x1="352" y1="130" x2="422" y2="150"/><line class="ai-edge" x1="352" y1="130" x2="422" y2="190"/><line class="ai-edge" x1="352" y1="130" x2="422" y2="230"/><line class="ai-edge" x1="352" y1="170" x2="422" y2="110"/><line class="ai-edge" x1="352" y1="170" x2="422" y2="150"/><line class="ai-edge" x1="352" y1="170" x2="422" y2="190"/><line class="ai-edge" x1="352" y1="170" x2="422" y2="230"/><line class="ai-edge" x1="352" y1="210" x2="422" y2="110"/><line class="ai-edge" x1="352" y1="210" x2="422" y2="150"/><line class="ai-edge" x1="352" y1="210" x2="422" y2="190"/><line class="ai-edge" x1="352" y1="210" x2="422" y2="230"/>
+<line class="ai-edge" x1="422" y1="110" x2="492" y2="110"/><line class="ai-edge" x1="422" y1="110" x2="492" y2="150"/><line class="ai-edge" x1="422" y1="110" x2="492" y2="190"/><line class="ai-edge" x1="422" y1="110" x2="492" y2="230"/><line class="ai-edge" x1="422" y1="150" x2="492" y2="110"/><line class="ai-edge" x1="422" y1="150" x2="492" y2="150"/><line class="ai-edge" x1="422" y1="150" x2="492" y2="190"/><line class="ai-edge" x1="422" y1="150" x2="492" y2="230"/><line class="ai-edge" x1="422" y1="190" x2="492" y2="110"/><line class="ai-edge" x1="422" y1="190" x2="492" y2="150"/><line class="ai-edge" x1="422" y1="190" x2="492" y2="190"/><line class="ai-edge" x1="422" y1="190" x2="492" y2="230"/><line class="ai-edge" x1="422" y1="230" x2="492" y2="110"/><line class="ai-edge" x1="422" y1="230" x2="492" y2="150"/><line class="ai-edge" x1="422" y1="230" x2="492" y2="190"/><line class="ai-edge" x1="422" y1="230" x2="492" y2="230"/>
+<line class="ai-edge" x1="492" y1="110" x2="562" y2="150"/><line class="ai-edge" x1="492" y1="110" x2="562" y2="190"/><line class="ai-edge" x1="492" y1="150" x2="562" y2="150"/><line class="ai-edge" x1="492" y1="150" x2="562" y2="190"/><line class="ai-edge" x1="492" y1="190" x2="562" y2="150"/><line class="ai-edge" x1="492" y1="190" x2="562" y2="190"/><line class="ai-edge" x1="492" y1="230" x2="562" y2="150"/><line class="ai-edge" x1="492" y1="230" x2="562" y2="190"/>
+<circle class="ai-node ai-l1" cx="352" cy="130" r="10"/><circle class="ai-node ai-l1" cx="352" cy="170" r="10"/><circle class="ai-node ai-l1" cx="352" cy="210" r="10"/>
+<circle class="ai-node ai-l2" cx="422" cy="110" r="10"/><circle class="ai-node ai-l2" cx="422" cy="150" r="10"/><circle class="ai-node ai-l2" cx="422" cy="190" r="10"/><circle class="ai-node ai-l2" cx="422" cy="230" r="10"/>
+<circle class="ai-node ai-l3" cx="492" cy="110" r="10"/><circle class="ai-node ai-l3" cx="492" cy="150" r="10"/><circle class="ai-node ai-l3" cx="492" cy="190" r="10"/><circle class="ai-node ai-l3" cx="492" cy="230" r="10"/>
+<circle class="ai-node ai-l4" cx="562" cy="150" r="10"/><circle class="ai-node ai-l4" cx="562" cy="190" r="10"/>
+<line class="ai-flow" x1="636" y1="170" x2="806" y2="170"/>
+<g class="ai-tok ai-tok1" style="--tx:122px"><rect x="636" y="155" width="40" height="30" rx="15"/><rect class="ai-toklbl" x="646" y="167" width="20" height="6" rx="3"/></g>
+<g class="ai-tok ai-tok2" style="--tx:60px"><rect x="684" y="155" width="54" height="30" rx="15"/><rect class="ai-toklbl" x="694" y="167" width="34" height="6" rx="3"/></g>
+<g class="ai-tok ai-tok3" style="--tx:8px"><rect x="746" y="155" width="44" height="30" rx="15"/><rect class="ai-toklbl" x="756" y="167" width="24" height="6" rx="3"/></g>
+<g class="ai-llm"><rect class="ai-llmbox" x="806" y="110" width="100" height="120" rx="18"/><text class="ai-llmt" x="856.0" y="166.0" text-anchor="middle">LLM</text><rect class="ai-bar" x="824" y="180.0" width="64" height="4" rx="2"/><rect class="ai-bar" x="824" y="190.0" width="64" height="4" rx="2"/><rect class="ai-bar" x="824" y="200.0" width="64" height="4" rx="2"/></g>
+<line class="ai-w" x1="906" y1="170" x2="918" y2="170"/>
+<g class="ai-nexttok"><rect x="918" y="155" width="48" height="30" rx="15"/><rect class="ai-toklbl2" x="928" y="167" width="28" height="6" rx="3"/></g>
+</svg>
+<svg class="m ai-svg" viewBox="0 0 340 672" role="img" aria-label="Animated diagram in three steps. A perceptron weighs its inputs, adds them up and passes the total through a step function. A neural network stacks layers of those units. A language model reads a stream of tokens and produces the next token.">
+<title>From a perceptron to a language model</title>
+<rect class="ai-card" x="10" y="10" width="320" height="200" rx="22"/>
+<rect class="ai-card" x="10" y="226" width="320" height="210" rx="22"/>
+<rect class="ai-card" x="10" y="452" width="320" height="210" rx="22"/>
+<text class="ai-title" x="170" y="42" text-anchor="middle">Perceptron</text>
+<text class="ai-title" x="170" y="258" text-anchor="middle">Neural network</text>
+<text class="ai-title" x="170" y="484" text-anchor="middle">Language model</text>
+<text class="ai-cap" x="170" y="192" text-anchor="middle">Weighted sum, then a step function</text>
+<text class="ai-cap" x="170" y="418" text-anchor="middle">Layers of perceptrons</text>
+<text class="ai-cap" x="170" y="644" text-anchor="middle">Tokens in, next token out</text>
+<path class="ai-chev" d="M163 214L170 222L177 214"/>
+<path class="ai-chev" d="M163 440L170 448L177 440"/>
+<line class="ai-w" style="stroke-width:1.5px" x1="48" y1="84" x2="126" y2="112"/>
+<line class="ai-w" style="stroke-width:4px" x1="48" y1="112" x2="126" y2="112"/>
+<line class="ai-w" style="stroke-width:2.5px" x1="48" y1="140" x2="126" y2="112"/>
+<line class="ai-w" x1="148" y1="112" x2="168" y2="112"/>
+<line class="ai-w" x1="228" y1="112" x2="269" y2="112"/>
+<circle class="ai-in" cx="48" cy="84" r="11"/>
+<circle class="ai-in" cx="48" cy="112" r="11"/>
+<circle class="ai-in" cx="48" cy="140" r="11"/>
+<circle class="ai-sum" cx="126" cy="112" r="22"/><text class="ai-sigma" x="126" y="120" text-anchor="middle">&#931;</text>
+<rect class="ai-stepbox" x="168" y="86" width="60" height="52" rx="12"/>
+<path class="ai-step" pathLength="100" d="M178 124H198V100H218"/>
+<circle class="ai-out" cx="280" cy="112" r="11"/>
+<circle class="ai-sig" cx="48" cy="84" r="5" style="--dx:78px;--dy:28px"/>
+<circle class="ai-sig" cx="48" cy="112" r="5" style="--dx:78px;--dy:0px"/>
+<circle class="ai-sig" cx="48" cy="140" r="5" style="--dx:78px;--dy:-28px"/>
+<line class="ai-edge" x1="70" y1="310" x2="140" y2="295"/><line class="ai-edge" x1="70" y1="310" x2="140" y2="325"/><line class="ai-edge" x1="70" y1="310" x2="140" y2="355"/><line class="ai-edge" x1="70" y1="310" x2="140" y2="385"/><line class="ai-edge" x1="70" y1="340" x2="140" y2="295"/><line class="ai-edge" x1="70" y1="340" x2="140" y2="325"/><line class="ai-edge" x1="70" y1="340" x2="140" y2="355"/><line class="ai-edge" x1="70" y1="340" x2="140" y2="385"/><line class="ai-edge" x1="70" y1="370" x2="140" y2="295"/><line class="ai-edge" x1="70" y1="370" x2="140" y2="325"/><line class="ai-edge" x1="70" y1="370" x2="140" y2="355"/><line class="ai-edge" x1="70" y1="370" x2="140" y2="385"/>
+<line class="ai-edge" x1="140" y1="295" x2="210" y2="295"/><line class="ai-edge" x1="140" y1="295" x2="210" y2="325"/><line class="ai-edge" x1="140" y1="295" x2="210" y2="355"/><line class="ai-edge" x1="140" y1="295" x2="210" y2="385"/><line class="ai-edge" x1="140" y1="325" x2="210" y2="295"/><line class="ai-edge" x1="140" y1="325" x2="210" y2="325"/><line class="ai-edge" x1="140" y1="325" x2="210" y2="355"/><line class="ai-edge" x1="140" y1="325" x2="210" y2="385"/><line class="ai-edge" x1="140" y1="355" x2="210" y2="295"/><line class="ai-edge" x1="140" y1="355" x2="210" y2="325"/><line class="ai-edge" x1="140" y1="355" x2="210" y2="355"/><line class="ai-edge" x1="140" y1="355" x2="210" y2="385"/><line class="ai-edge" x1="140" y1="385" x2="210" y2="295"/><line class="ai-edge" x1="140" y1="385" x2="210" y2="325"/><line class="ai-edge" x1="140" y1="385" x2="210" y2="355"/><line class="ai-edge" x1="140" y1="385" x2="210" y2="385"/>
+<line class="ai-edge" x1="210" y1="295" x2="280" y2="325"/><line class="ai-edge" x1="210" y1="295" x2="280" y2="355"/><line class="ai-edge" x1="210" y1="325" x2="280" y2="325"/><line class="ai-edge" x1="210" y1="325" x2="280" y2="355"/><line class="ai-edge" x1="210" y1="355" x2="280" y2="325"/><line class="ai-edge" x1="210" y1="355" x2="280" y2="355"/><line class="ai-edge" x1="210" y1="385" x2="280" y2="325"/><line class="ai-edge" x1="210" y1="385" x2="280" y2="355"/>
+<circle class="ai-node ai-l1" cx="70" cy="310" r="9"/><circle class="ai-node ai-l1" cx="70" cy="340" r="9"/><circle class="ai-node ai-l1" cx="70" cy="370" r="9"/>
+<circle class="ai-node ai-l2" cx="140" cy="295" r="9"/><circle class="ai-node ai-l2" cx="140" cy="325" r="9"/><circle class="ai-node ai-l2" cx="140" cy="355" r="9"/><circle class="ai-node ai-l2" cx="140" cy="385" r="9"/>
+<circle class="ai-node ai-l3" cx="210" cy="295" r="9"/><circle class="ai-node ai-l3" cx="210" cy="325" r="9"/><circle class="ai-node ai-l3" cx="210" cy="355" r="9"/><circle class="ai-node ai-l3" cx="210" cy="385" r="9"/>
+<circle class="ai-node ai-l4" cx="280" cy="325" r="9"/><circle class="ai-node ai-l4" cx="280" cy="355" r="9"/>
+<line class="ai-flow" x1="28" y1="560" x2="176" y2="560"/>
+<g class="ai-tok ai-tok1" style="--tx:106px"><rect x="28" y="545" width="34" height="30" rx="15"/><rect class="ai-toklbl" x="38" y="557" width="14" height="6" rx="3"/></g>
+<g class="ai-tok ai-tok2" style="--tx:54px"><rect x="68" y="545" width="46" height="30" rx="15"/><rect class="ai-toklbl" x="78" y="557" width="26" height="6" rx="3"/></g>
+<g class="ai-tok ai-tok3" style="--tx:12px"><rect x="120" y="545" width="36" height="30" rx="15"/><rect class="ai-toklbl" x="130" y="557" width="16" height="6" rx="3"/></g>
+<g class="ai-llm"><rect class="ai-llmbox" x="176" y="515" width="78" height="90" rx="18"/><text class="ai-llmt" x="215.0" y="556.0" text-anchor="middle">LLM</text><rect class="ai-bar" x="194" y="570.0" width="42" height="4" rx="2"/><rect class="ai-bar" x="194" y="580.0" width="42" height="4" rx="2"/><rect class="ai-bar" x="194" y="590.0" width="42" height="4" rx="2"/></g>
+<line class="ai-w" x1="254" y1="560" x2="266" y2="560"/>
+<g class="ai-nexttok"><rect x="266" y="545" width="48" height="30" rx="15"/><rect class="ai-toklbl2" x="276" y="557" width="28" height="6" rx="3"/></g>
+</svg>
+          </div>
+          <p class="sub-label">Hands-on work in my public notebooks</p>
+          <div class="ai-projects">
+            <article class="ai-proj">
+              <p class="project-kicker">Deep learning</p>
+              <h3>Boat photo classifier</h3>
+              <p>A convolutional neural network in TensorFlow and Keras that sorts boat photos into nine types, followed by a version built on MobileNetV2 transfer learning.</p>
+            </article>
+            <article class="ai-proj">
+              <p class="project-kicker">Natural language processing</p>
+              <h3>Review topic modeling</h3>
+              <p>Cleaned and tagged a set of phone reviews with NLTK, then used gensim LDA to find the topics people wrote about, such as battery and camera.</p>
+            </article>
+          </div>
+          <p class="ai-repolink"><a href="https://github.com/whoustondev/ai-engineer-notebooks" target="_blank" rel="noopener">See the notebooks on GitHub</a></p>
+        </article>
+      </li>
+
       <!--
         ADD A NEW CHAPTER HERE. Template (HTML comment, not shown to visitors):
 
       <li class="chapter">
-        <div class="chapter-marker" aria-hidden="true"><span>10</span></div>
+        <div class="chapter-marker" aria-hidden="true"><span>11</span></div>
         <article class="chapter-body">
           <p class="chapter-date">Role &middot; Mon YYYY &ndash; Mon YYYY</p>   (delete if no resume date)
           <h2>Chapter title</h2>
@@ -829,11 +946,21 @@
       </li>
       -->
     </ol>
+    <section class="band ai-next" id="whats-next" aria-labelledby="next-title">
+      <p class="chapter-kicker">What&rsquo;s next</p>
+      <h2 id="next-title">Where I want to build next</h2>
+      <p>I&rsquo;m looking for my next role on a data or backend platform team: streaming pipelines, analytics stores like ClickHouse, and the observability around them. I like mentoring other engineers, and I want to keep putting what I learned in AI engineering to work on real systems.</p>
+      <div class="actions">
+        <a class="button" href="https://willhouston.net/will-houston-resume-2.0.pdf">Download resume</a>
+        <a class="button secondary" href="contact.php">Get in touch</a>
+        <a class="button secondary" href="https://github.com/whoustondev" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </section>
   </main>
   <footer class="site-footer">
     <span>Will Houston · Senior Software Engineer / Team Lead · Lakeland, Florida</span>
     <div class="social"><a href="https://github.com/whoustondev" rel="me noopener" target="_blank"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="currentColor"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.7 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></svg><span>GitHub</span></a><a href="https://www.linkedin.com/in/houstonwilliam" rel="me noopener" target="_blank"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="currentColor"><path d="M20.4 20.4h-3.5v-5.6c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9v5.7H9.4V9h3.4v1.6a3.7 3.7 0 0 1 3.3-1.8c3.6 0 4.3 2.4 4.3 5.4v6.2zM5.3 7.4a2 2 0 1 1 0-4.1 2 2 0 0 1 0 4.1zM7.1 20.4H3.6V9h3.5v11.4zM22.2 0H1.8C.8 0 0 .8 0 1.7v20.5c0 1 .8 1.8 1.8 1.8h20.4c1 0 1.8-.8 1.8-1.8V1.7c0-.9-.8-1.7-1.8-1.7z"/></svg><span>LinkedIn</span></a></div>
   </footer>
-  <script src="nav.js?v=20261210h"></script>
+  <script src="nav.js?v=20261211a"></script>
 </body>
 </html>
