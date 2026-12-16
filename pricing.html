@@ -14,13 +14,19 @@
     img{max-width:100%;display:block} a{color:inherit}
     .site-header{position:sticky;top:0;z-index:100;backdrop-filter:blur(12px);background:rgba(255,255,255,.86);border-bottom:1px solid rgba(13,24,32,.08)}
     .nav{max-width:var(--max);margin:0 auto;padding:18px 24px;display:flex;align-items:center;justify-content:space-between;gap:24px}
-    .brand{display:flex;align-items:center;gap:14px;text-decoration:none}
+    .brand{display:flex;align-items:center;gap:14px;text-decoration:none;min-width:0}
+    .brand-text{display:flex;flex-direction:column;gap:3px;line-height:1}
+    .brand-top{font-size:1.25rem;font-weight:700}
+    .brand-bottom{font-size:.72rem;font-weight:600;color:rgba(13,24,32,.58);letter-spacing:.01em}
     .brand img{width:48px;height:48px;object-fit:contain}
-    .brand-top,h1,h2,h3,.price{font-family:Antonio,sans-serif;text-transform:uppercase;letter-spacing:.04em}
-    .nav-links{display:flex;gap:22px}
+    .brand-top,h1,h2,h3,.price{font-family:Antonio,sans-serif;text-transform:uppercase;letter-spacing:.03em}
+    h1,h2,h3{margin:0;line-height:.98}
+    .nav-links{display:flex;gap:22px;font-size:.95rem}
     .nav-links a{text-decoration:none;color:rgba(13,24,32,.76)}
-    .nav-cta,.button{display:inline-flex;align-items:center;justify-content:center;border-radius:999px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;min-height:44px;padding:0 18px}
-    .hero,.section,.footer{max-width:var(--max);margin:0 auto;padding-left:24px;padding-right:24px}
+    .nav-cta,.button{display:inline-flex;align-items:center;justify-content:center;border-radius:999px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700}
+    .nav-cta{height:44px;padding:0 18px;font-weight:600}
+    .button{min-height:50px;padding:0 22px}
+    .hero,.section,.site-footer{max-width:var(--max);margin:0 auto;padding-left:24px;padding-right:24px}
     .hero{padding:56px 24px 34px} h1{margin:0;font-size:clamp(2.8rem,8vw,5rem);line-height:.95}
     .eyebrow{color:var(--ocean);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:.85rem}
     .hero p,.section-copy,.card p,.faq p{line-height:1.75;color:rgba(13,24,32,.8)}
@@ -34,16 +40,21 @@
     .price{font-size:2.4rem;margin:8px 0} .price small{font-size:.9rem;font-family:Inter,sans-serif;text-transform:none}
     .button.secondary{background:transparent;color:var(--ink);border:1px solid rgba(13,24,32,.12)}
     .cta-panel{background:linear-gradient(135deg,#0d1820,#11415a);color:#fff} .cta-panel p{color:rgba(255,255,255,.82)} .cta-panel .button{background:#fff;color:var(--ink)}
-    .footer{padding:36px 24px;display:flex;justify-content:space-between;gap:12px;color:rgba(13,24,32,.62)}
-    @media(max-width:900px){.pricing-grid,.faq-grid{grid-template-columns:1fr}.nav{flex-wrap:wrap}.nav-links{width:100%}}
+    .site-footer{padding:26px 24px 44px;display:flex;justify-content:space-between;gap:16px;color:rgba(13,24,32,.62)}
+    @media(max-width:900px){.pricing-grid,.faq-grid{grid-template-columns:1fr}}
+    @media(max-width:760px){.nav{flex-wrap:wrap}.nav-links{width:100%;order:3}.site-footer{flex-direction:column}}
+  
+    .nav-links a[aria-current="page"]{color:var(--ink)}
   </style>
 </head>
 <body>
 <header class="site-header"><nav class="nav">
-  <a class="brand" href="index.html"><img src="ChatGPT Image Aug 21, 2025, 01_11_13 PM.png" alt=""><span class="brand-top">Jawsnapper</span></a>
-  <div class="nav-links"><a href="index.html#services">Services</a><a href="index.html#about">About</a><a href="pricing.html">Pricing</a><a href="contact.html">Contact</a></div>
-  <a class="nav-cta" href="contact.html">Get help</a>
-</nav></header>
+    <a class="brand" href="index.html"><img src="ChatGPT Image Aug 21, 2025, 01_11_13 PM.png" alt="">
+      <span class="brand-text"><span class="brand-top">Jawsnapper</span><span class="brand-bottom">Software, automation, and AI</span></span>
+    </a>
+    <div class="nav-links"><a href="index.html#services">Services</a><a href="index.html#example">Examples</a><a href="index.html#about">About</a><a href="pricing.html" aria-current="page">Pricing</a><a href="contact.html">Contact</a></div>
+    <a class="nav-cta" href="contact.html">Get help</a>
+  </nav></header>
 <main>
   <section class="hero"><span class="eyebrow">Billing</span><h1>Pay for work that ships.</h1><p>Most work starts hourly. Bigger systems get a scope. The website package is still here if a site is actually the job.</p></section>
   <section class="section"><h2>How to hire Jawsnapper</h2>
@@ -70,5 +81,5 @@
   </section>
   <section class="section"><div class="cta-panel"><h2>Tell us what is stuck.</h2><p>A sentence is enough.</p><a class="button" href="contact.html">Email Jawsnapper</a></div></section>
 </main>
-<footer class="footer"><div>&copy; 2026 Jawsnapper. Lakeland, Florida.</div><div>Hourly when it is messy. Quoted when it is clear.</div></footer>
+<footer class="site-footer"><div>&copy; 2026 Jawsnapper. Lakeland, Florida.</div><div>All byte. No bark.</div></footer>
 </body></html>

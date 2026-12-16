@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Jawsnapper Web Co. | Contact</title>
-  <link rel="icon" href="jawsnapper-logo-actual.png" type="image/png">
+  <title>Jawsnapper | Contact</title>
+  <link rel="icon" href="jawsnapper-straight-up.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Antonio:wght@400;500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -56,6 +56,7 @@
       align-items: center;
       gap: 14px;
       text-decoration: none;
+      min-width: 0;
     }
 
     .brand img {
@@ -67,16 +68,18 @@
     .brand-text {
       display: flex;
       flex-direction: column;
+      gap: 3px;
       line-height: 1;
     }
 
     .brand-top,
-    .brand-bottom,
     h1,
     h2 {
       font-family: "Antonio", sans-serif;
       text-transform: uppercase;
-      letter-spacing: 0.04em;
+      letter-spacing: 0.03em;
+      margin: 0;
+      line-height: 0.98;
     }
 
     .brand-top {
@@ -85,9 +88,10 @@
     }
 
     .brand-bottom {
-      margin-top: 4px;
-      font-size: 0.9rem;
-      color: var(--ocean);
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: rgba(13, 24, 32, 0.58);
+      letter-spacing: 0.01em;
     }
 
     .nav-links {
@@ -113,20 +117,28 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      min-height: 48px;
-      padding: 0 20px;
       border-radius: 999px;
       background: var(--ink);
       color: var(--white);
       text-decoration: none;
       font-weight: 700;
+    }
+
+    .nav-cta {
+      height: 44px;
+      padding: 0 18px;
+      font-weight: 600;
+    }
+
+    .button {
+      min-height: 48px;
+      padding: 0 20px;
       border: 0;
       cursor: pointer;
     }
 
     .hero,
-    .content,
-    .footer {
+    .content {
       max-width: var(--max);
       margin: 0 auto;
       padding-left: 24px;
@@ -246,13 +258,13 @@
       padding-left: 18px;
     }
 
-    .footer {
-      padding-top: 20px;
-      padding-bottom: 42px;
+    .site-footer {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 26px 24px 44px;
       display: flex;
       justify-content: space-between;
       gap: 16px;
-      font-size: 0.95rem;
       color: rgba(13, 24, 32, 0.62);
     }
 
@@ -271,37 +283,24 @@
       .nav-links {
         width: 100%;
         order: 3;
-        justify-content: space-between;
-        gap: 14px;
-        overflow-x: auto;
-        padding-bottom: 4px;
       }
 
-      .footer {
+      .site-footer {
         flex-direction: column;
       }
     }
+
+    .nav-links a[aria-current="page"]{color:var(--ink)}
   </style>
 </head>
 <body>
-  <header class="site-header">
-    <nav class="nav">
-      <a class="brand" href="index.html">
-        <img src="ChatGPT Image Aug 21, 2025, 01_11_13 PM.png" alt="Jawsnapper wave icon">
-        <span class="brand-text">
-          <span class="brand-top">Jawsnapper</span>
-        </span>
-      </a>
-      <div class="nav-links">
-        <a href="index.html#services">Services</a>
-        <a href="index.html#about">About</a>
-        <a href="index.html#process">Process</a>
-        <a href="pricing.html">Pricing</a>
-        <a class="active" href="contact.html">Contact</a>
-      </div>
-      <a class="nav-cta" href="contact.html">Start a Project</a>
-    </nav>
-  </header>
+  <header class="site-header"><nav class="nav">
+    <a class="brand" href="index.html"><img src="ChatGPT Image Aug 21, 2025, 01_11_13 PM.png" alt="">
+      <span class="brand-text"><span class="brand-top">Jawsnapper</span><span class="brand-bottom">Software, automation, and AI</span></span>
+    </a>
+    <div class="nav-links"><a href="index.html#services">Services</a><a href="index.html#example">Examples</a><a href="index.html#about">About</a><a href="pricing.html">Pricing</a><a href="contact.html" aria-current="page">Contact</a></div>
+    <a class="nav-cta" href="contact.html">Get help</a>
+  </nav></header>
 
   <main>
     <section class="hero">
@@ -377,9 +376,6 @@
     </section>
   </main>
 
-  <footer class="footer">
-    <div>&copy; 2026 Jawsnapper Web Co.</div>
-    <div>Clear scopes. Better sites. Less guessing.</div>
-  </footer>
+  <footer class="site-footer"><div>&copy; 2026 Jawsnapper. Lakeland, Florida.</div><div>All byte. No bark.</div></footer>
 </body>
 </html>
