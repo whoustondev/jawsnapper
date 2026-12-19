@@ -1,0 +1,35 @@
+/* Jawsnapper: shared styles for index.html, contact.html and pricing.html.
+   Page-specific rules stay in each page's own <style> block. */
+:root { --ink:#0d1820; --ocean:#0d5c78; --gold:#e3b15a; --white:#ffffff; --line:rgba(13,24,32,0.12); --shadow:0 20px 45px rgba(13,24,32,0.12); --max:1180px; }
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,sans-serif;color:var(--ink);background:radial-gradient(circle at top left,rgba(227,177,90,.18),transparent 32%),linear-gradient(180deg,#f8f2e8 0%,#f4f7f8 36%,#fff 100%)}
+img{max-width:100%;display:block}
+a{color:inherit}
+
+/* Header and nav */
+.site-header{position:sticky;top:0;z-index:100;backdrop-filter:blur(12px);background:rgba(255,255,255,.86);border-bottom:1px solid rgba(13,24,32,.08)}
+.nav{max-width:var(--max);margin:0 auto;padding:18px 24px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{display:flex;align-items:center;gap:14px;text-decoration:none;min-width:0}
+.brand img{width:48px;height:48px;object-fit:contain}
+.brand-text{display:flex;flex-direction:column;gap:3px;line-height:1}
+.brand-top,h1,h2,h3{font-family:Antonio,sans-serif;text-transform:uppercase;letter-spacing:.03em;margin:0;line-height:.98}
+.brand-top{font-size:1.25rem;font-weight:700}
+.brand-bottom{font-size:.72rem;font-weight:600;color:rgba(13,24,32,.58);letter-spacing:.01em}
+.nav-links{display:flex;gap:22px;font-size:.95rem}
+.nav-links a{text-decoration:none;color:rgba(13,24,32,.76)}
+.nav-links a:hover,.nav-links a:focus-visible,.nav-links a[aria-current="page"]{color:var(--ink)}
+
+/* Buttons */
+.nav-cta,.button{display:inline-flex;align-items:center;justify-content:center;border-radius:999px;background:var(--ink);color:var(--white);text-decoration:none;font-weight:700}
+.nav-cta{height:44px;padding:0 18px;font-weight:600}
+.button{min-height:50px;padding:0 22px}
+
+/* Footer */
+.site-footer{max-width:var(--max);margin:0 auto;padding:26px 24px 44px;display:flex;justify-content:space-between;gap:16px;color:rgba(13,24,32,.62)}
+
+/* Responsive header and footer */
+@media(max-width:760px){
+  .nav{flex-wrap:wrap}
+  .nav-links{width:100%;order:3;justify-content:space-between;gap:8px}
+  .site-footer{flex-direction:column}
+}

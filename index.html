@@ -4,35 +4,33 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Jawsnapper | Software, automation, and AI in Lakeland</title>
+  <meta name="description" content="Jawsnapper builds software, automation, and AI that does real jobs for Central Florida businesses, based in Lakeland.">
+  <link rel="canonical" href="https://jawsnapper.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Jawsnapper">
+  <meta property="og:title" content="Jawsnapper | Software, automation, and AI in Lakeland">
+  <meta property="og:description" content="Jawsnapper builds software, automation, and AI that does real jobs for Central Florida businesses, based in Lakeland.">
+  <meta property="og:url" content="https://jawsnapper.com/">
+  <meta property="og:image" content="https://jawsnapper.com/jawsnapper-straight-up.png">
+  <meta property="og:image:alt" content="Jawsnapper logo">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Jawsnapper | Software, automation, and AI in Lakeland">
+  <meta name="twitter:description" content="Jawsnapper builds software, automation, and AI that does real jobs for Central Florida businesses, based in Lakeland.">
+  <meta name="twitter:image" content="https://jawsnapper.com/jawsnapper-straight-up.png">
   <link rel="icon" href="jawsnapper-straight-up.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Antonio:wght@400;500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="site.css?v=20261219a">
   <style>
-    :root { --ink:#0d1820; --ocean:#0d5c78; --gold:#e3b15a; --white:#ffffff; --line:rgba(13,24,32,0.12); --shadow:0 20px 45px rgba(13,24,32,0.12); --max:1180px; }
-    *{box-sizing:border-box} html{scroll-behavior:smooth}
-    body{margin:0;font-family:Inter,sans-serif;color:var(--ink);background:radial-gradient(circle at top left,rgba(227,177,90,.18),transparent 32%),linear-gradient(180deg,#f8f2e8 0%,#f4f7f8 36%,#fff 100%)}
-    img{max-width:100%;display:block} a{color:inherit}
-    .site-header{position:sticky;top:0;z-index:100;backdrop-filter:blur(12px);background:rgba(255,255,255,.86);border-bottom:1px solid rgba(13,24,32,.08)}
-    .nav{max-width:var(--max);margin:0 auto;padding:18px 24px;display:flex;align-items:center;justify-content:space-between;gap:24px}
-    .brand{display:flex;align-items:center;gap:14px;text-decoration:none;min-width:0}
-    .brand img{width:48px;height:48px;object-fit:contain}
-    .brand-text{display:flex;flex-direction:column;gap:3px;line-height:1}
-    .brand-top,h1,h2,h3{font-family:Antonio,sans-serif;text-transform:uppercase;letter-spacing:.03em;margin:0;line-height:.98}
-    .brand-top{font-size:1.25rem;font-weight:700}
-    .brand-bottom{font-size:.72rem;font-weight:600;color:rgba(13,24,32,.58);letter-spacing:.01em}
-    .nav-links{display:flex;gap:22px;font-size:.95rem}
-    .nav-links a{text-decoration:none;color:rgba(13,24,32,.76)}
-    .nav-cta,.button{display:inline-flex;align-items:center;justify-content:center;border-radius:999px;background:var(--ink);color:var(--white);text-decoration:none;font-weight:700}
-    .nav-cta{height:44px;padding:0 18px;font-weight:600}
-    .hero,.section,.site-footer{max-width:var(--max);margin:0 auto;padding-left:24px;padding-right:24px}
+    html{scroll-behavior:smooth}
+    .hero,.section{max-width:var(--max);margin:0 auto;padding-left:24px;padding-right:24px}
     .hero{padding:48px 24px 40px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(280px,.9fr);gap:36px;align-items:center}
     .eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:.85rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ocean);margin-bottom:18px}
     h1{font-size:clamp(3rem,8vw,6.4rem);max-width:12ch}
     .hero-copy p,.section-copy p,.bio-copy p,.contact-card p,.sample p{font-size:1.05rem;line-height:1.75;color:rgba(13,24,32,.8)}
     .hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px}
-    .button,.button-secondary{min-height:50px;padding:0 22px}
-    .button-secondary{border:1px solid rgba(13,24,32,.12);background:rgba(255,255,255,.7);color:var(--ink);display:inline-flex;align-items:center;justify-content:center;border-radius:999px;text-decoration:none;font-weight:700}
+    .button-secondary{border:1px solid rgba(13,24,32,.12);background:rgba(255,255,255,.7);color:var(--ink);display:inline-flex;align-items:center;justify-content:center;border-radius:999px;text-decoration:none;font-weight:700;min-height:50px;padding:0 22px}
     .hero-note{margin-top:20px;font-size:.92rem;color:rgba(13,24,32,.64)}
     .hero-visual{min-height:420px}
     .hero-card{position:relative;height:100%;border-radius:28px;overflow:hidden;box-shadow:var(--shadow)}
@@ -61,17 +59,15 @@
     .cta-panel{background:linear-gradient(135deg,#0d1820,#11415a);color:#fff}
     .cta-panel p{color:rgba(255,255,255,.82)}
     .cta-panel .button{background:#fff;color:var(--ink)}
-    .site-footer{padding:26px 24px 44px;display:flex;justify-content:space-between;gap:16px;color:rgba(13,24,32,.62)}
     @media(max-width:1024px){.hero,.section-head,.bio-grid,.contact-grid,.cards,.process-grid,.sample-grid{grid-template-columns:1fr}}
-    @media(max-width:760px){.nav{flex-wrap:wrap}.nav-links{width:100%;order:3;justify-content:space-between;gap:8px}.site-footer{flex-direction:column}}
   </style>
 </head>
 <body>
   <header class="site-header"><nav class="nav">
-    <a class="brand" href="#top"><img src="ChatGPT Image Aug 21, 2025, 01_11_13 PM.png" alt="">
+    <a class="brand" href="#top"><img src="jawsnapper-mark.png" alt="">
       <span class="brand-text"><span class="brand-top">Jawsnapper</span><span class="brand-bottom">Software, automation, and AI</span></span>
     </a>
-    <div class="nav-links"><a href="#services">Services</a><a href="#example">Examples</a><a href="#about">About</a><a href="pricing.html">Pricing</a><a href="contact.html">Contact</a></div>
+    <div class="nav-links"><a href="#example">Examples</a><a href="#services">Services</a><a href="#about">About</a><a href="pricing.html">Pricing</a><a href="contact.html">Contact</a></div>
     <a class="nav-cta" href="contact.html">Get help</a>
   </nav></header>
   <main id="top">
@@ -86,8 +82,8 @@
       <div class="hero-visual"><div class="hero-card"><img src="jawsnapper-straight-up.png" alt="Jawsnapper logo"><div class="hero-badge"><strong>All byte. No bark.</strong><span>Software, automation, and AI for businesses that are tired of doing the same work by hand.</span></div></div></div>
     </section>
     <section class="ticker" aria-label="highlights"><div class="ticker-track">
-      <div class="ticker-group"><span class="ticker-item"><img src="ChatGPT Image Aug 21, 2025, 01_11_13 PM.png" alt="">Automate</span><span class="ticker-item"><img src="ChatGPT Image Aug 21, 2025, 01_11_13 PM.png" alt="">Build</span><span class="ticker-item"><img src="ChatGPT Image Aug 21, 2025, 01_11_13 PM.png" alt="">Connect</span><span class="ticker-item"><img src="ChatGPT Image Aug 21, 2025, 01_11_13 PM.png" alt="">Ship</span><span class="ticker-item"><img src="ChatGPT Image Aug 21, 2025, 01_11_13 PM.png" alt="">Stay</span></div>
-      <div class="ticker-group"><span class="ticker-item"><img src="ChatGPT Image Aug 21, 2025, 01_11_13 PM.png" alt="">Automate</span><span class="ticker-item"><img src="ChatGPT Image Aug 21, 2025, 01_11_13 PM.png" alt="">Build</span><span class="ticker-item"><img src="ChatGPT Image Aug 21, 2025, 01_11_13 PM.png" alt="">Connect</span><span class="ticker-item"><img src="ChatGPT Image Aug 21, 2025, 01_11_13 PM.png" alt="">Ship</span><span class="ticker-item"><img src="ChatGPT Image Aug 21, 2025, 01_11_13 PM.png" alt="">Stay</span></div>
+      <div class="ticker-group"><span class="ticker-item"><img src="jawsnapper-mark.png" alt="">Automate</span><span class="ticker-item"><img src="jawsnapper-mark.png" alt="">Build</span><span class="ticker-item"><img src="jawsnapper-mark.png" alt="">Connect</span><span class="ticker-item"><img src="jawsnapper-mark.png" alt="">Ship</span><span class="ticker-item"><img src="jawsnapper-mark.png" alt="">Stay</span></div>
+      <div class="ticker-group"><span class="ticker-item"><img src="jawsnapper-mark.png" alt="">Automate</span><span class="ticker-item"><img src="jawsnapper-mark.png" alt="">Build</span><span class="ticker-item"><img src="jawsnapper-mark.png" alt="">Connect</span><span class="ticker-item"><img src="jawsnapper-mark.png" alt="">Ship</span><span class="ticker-item"><img src="jawsnapper-mark.png" alt="">Stay</span></div>
     </div></section>
     <section class="section" id="example">
       <div class="section-head">
